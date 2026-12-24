@@ -1,6 +1,6 @@
 {
  "schema": "gse.nfl_2026_all_games.v1",
- "generated_at_utc": "2026-12-24T09:03:59Z",
+ "generated_at_utc": "2026-12-24T09:08:17Z",
  "season": 2026,
  "source": "nflverse games.parquet (CC-BY 4.0)",
  "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",

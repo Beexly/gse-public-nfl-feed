@@ -92,18 +92,33 @@ def _espn_day(key: str) -> dict | None:
         return None
 
 
-def _parse_preseason_event(ev: dict) -> dict | None:
+def _is_2026_preseason(ev: dict) -> bool:
     season = ev.get("season") or {}
-    if int(season.get("type") or 0) != 1 or int(season.get("year") or 0) != 2026:
+    return int(season.get("type") or 0) == 1 and int(season.get("year") or 0) == 2026
+
+
+def _competitors(comp: dict) -> tuple[dict, dict]:
+    sides, scores = {}, {}
+    for t in comp.get("competitors", []):
+        side = t.get("homeAway")
+        sides[side] = (t.get("team") or {}).get("abbreviation")
+        scores[side] = t.get("score")
+    return sides, scores
+
+
+def _espn_score(raw) -> int | str:
+    return "" if raw in (None, "") else int(raw)
+
+
+def _parse_preseason_event(ev: dict) -> dict | None:
+    if not _is_2026_preseason(ev):
         return None
     comps = ev.get("competitions") or []
     comp = comps[0] if comps else {}
-    sides = {t.get("homeAway"): (t.get("team") or {}).get("abbreviation")
-             for t in comp.get("competitors", [])}
+    sides, scores = _competitors(comp)
     away_abbr, home_abbr = sides.get("away"), sides.get("home")
     if not away_abbr or not home_abbr:
         return None
-    scores = {t.get("homeAway"): t.get("score") for t in comp.get("competitors", [])}
     status = ((comp.get("status") or {}).get("type") or {})
     venue_raw = str((comp.get("venue") or {}).get("fullName") or "")
     kickoff = str(ev.get("date", ""))
@@ -116,10 +131,10 @@ def _parse_preseason_event(ev: dict) -> dict | None:
         "kickoff_utc": kickoff,
         "away_team": TEAM_NAMES.get(away_abbr, away_abbr),
         "away_abbr": away_abbr,
-        "away_score": "" if scores.get("away") in (None, "") else int(scores["away"]),
+        "away_score": _espn_score(scores.get("away")),
         "home_team": TEAM_NAMES.get(home_abbr, home_abbr),
         "home_abbr": home_abbr,
-        "home_score": "" if scores.get("home") in (None, "") else int(scores["home"]),
+        "home_score": _espn_score(scores.get("home")),
         "status": "FINAL" if status.get("completed") else "SCHEDULED",
         "venue": VENUE_SANITIZE.get(venue_raw, venue_raw),
     }
