@@ -12,53 +12,53 @@ game_id,season,season_type,week,gameday,kickoff_utc,away_team,away_abbr,away_sco
 2025_21_NE_DEN,2025,postseason,21,2026-01-25,2026-01-25T20:00:00Z,New England Patriots,NE,10,Denver Broncos,DEN,7,FINAL,Empower Field at Mile High
 2025_21_LA_SEA,2025,postseason,21,2026-01-25,2026-01-25T23:30:00Z,Los Angeles Rams,LA,27,Seattle Seahawks,SEA,31,FINAL,Lumen Field
 2025_22_SEA_NE,2025,postseason,22,2026-02-08,2026-02-08T23:30:00Z,Seattle Seahawks,SEA,29,New England Patriots,NE,13,FINAL,Levi's Stadium
-2026_pre_CAR_ARI,2026,preseason,1,2026-08-07,2026-08-07T00:00Z,Carolina Panthers,CAR,33,Arizona Cardinals,ARI,30,FINAL,Tom Benson Hall of Fame Stadium
+2026_pre_CAR_ARI,2026,preseason,1,2026-08-06,2026-08-07T00:00Z,Carolina Panthers,CAR,33,Arizona Cardinals,ARI,30,FINAL,Tom Benson Hall of Fame Stadium
 2026_pre_DET_CIN,2026,preseason,2,2026-08-13,2026-08-13T23:00Z,Detroit Lions,DET,14,Cincinnati Bengals,CIN,16,FINAL,Paycor Stadium
 2026_pre_GB_PIT,2026,preseason,2,2026-08-13,2026-08-13T23:00Z,Green Bay Packers,GB,9,Pittsburgh Steelers,PIT,28,FINAL,Acrisure Stadium
 2026_pre_IND_NE,2026,preseason,2,2026-08-13,2026-08-13T23:30Z,Indianapolis Colts,IND,13,New England Patriots,NE,13,FINAL,Gillette Stadium
-2026_pre_ARI_LV,2026,preseason,2,2026-08-14,2026-08-14T00:00Z,Arizona Cardinals,ARI,27,Las Vegas Raiders,LV,14,FINAL,Allegiant Stadium
-2026_pre_LAC_HOU,2026,preseason,2,2026-08-14,2026-08-14T00:00Z,Los Angeles Chargers,LAC,27,Houston Texans,HOU,7,FINAL,Reliant Stadium
-2026_pre_TEN_SF,2026,preseason,2,2026-08-14,2026-08-14T01:00Z,Tennessee Titans,TEN,19,San Francisco 49ers,SF,13,FINAL,Levi's Stadium
+2026_pre_ARI_LV,2026,preseason,2,2026-08-13,2026-08-14T00:00Z,Arizona Cardinals,ARI,27,Las Vegas Raiders,LV,14,FINAL,Allegiant Stadium
+2026_pre_LAC_HOU,2026,preseason,2,2026-08-13,2026-08-14T00:00Z,Los Angeles Chargers,LAC,27,Houston Texans,HOU,7,FINAL,Reliant Stadium
+2026_pre_TEN_SF,2026,preseason,2,2026-08-13,2026-08-14T01:00Z,Tennessee Titans,TEN,19,San Francisco 49ers,SF,13,FINAL,Levi's Stadium
 2026_pre_DEN_ATL,2026,preseason,2,2026-08-14,2026-08-14T23:00Z,Denver Broncos,DEN,27,Atlanta Falcons,ATL,7,FINAL,Mercedes-Benz Stadium
-2026_pre_MIA_WSH,2026,preseason,2,2026-08-14,2026-08-14T23:00Z,Miami Dolphins,MIA,7,WSH,WSH,20,FINAL,Northwest Stadium
+2026_pre_MIA_WAS,2026,preseason,2,2026-08-14,2026-08-14T23:00Z,Miami Dolphins,MIA,7,Washington Commanders,WAS,20,FINAL,Northwest Stadium
 2026_pre_TB_NYJ,2026,preseason,2,2026-08-14,2026-08-14T23:00Z,Tampa Bay Buccaneers,TB,24,New York Jets,NYJ,16,FINAL,MetLife Stadium
 2026_pre_CAR_BUF,2026,preseason,2,2026-08-15,2026-08-15T17:00Z,Carolina Panthers,CAR,14,Buffalo Bills,BUF,29,FINAL,Highmark Stadium
 2026_pre_CLE_CHI,2026,preseason,2,2026-08-15,2026-08-15T17:00Z,Cleveland Browns,CLE,10,Chicago Bears,CHI,34,FINAL,Soldier Field
 2026_pre_MIN_NYG,2026,preseason,2,2026-08-15,2026-08-15T17:00Z,Minnesota Vikings,MIN,13,New York Giants,NYG,10,FINAL,MetLife Stadium
 2026_pre_JAX_NO,2026,preseason,2,2026-08-15,2026-08-15T20:00Z,Jacksonville Jaguars,JAX,24,New Orleans Saints,NO,20,FINAL,New Orleans Superdome
-2026_pre_LAR_KC,2026,preseason,2,2026-08-15,2026-08-15T20:00Z,LAR,LAR,20,Kansas City Chiefs,KC,12,FINAL,Arrowhead Stadium
+2026_pre_LA_KC,2026,preseason,2,2026-08-15,2026-08-15T20:00Z,Los Angeles Rams,LA,20,Kansas City Chiefs,KC,12,FINAL,Arrowhead Stadium
 2026_pre_PHI_BAL,2026,preseason,2,2026-08-15,2026-08-15T23:00Z,Philadelphia Eagles,PHI,7,Baltimore Ravens,BAL,24,FINAL,M&T Bank Stadium
-2026_pre_DAL_SEA,2026,preseason,2,2026-08-16,2026-08-16T00:00Z,Dallas Cowboys,DAL,17,Seattle Seahawks,SEA,7,FINAL,Lumen Field
-2026_pre_LV_HOU,2026,preseason,3,2026-08-21,2026-08-21T00:00Z,Las Vegas Raiders,LV,22,Houston Texans,HOU,20,FINAL,Reliant Stadium
-2026_pre_SF_LAC,2026,preseason,3,2026-08-21,2026-08-21T02:00Z,San Francisco 49ers,SF,41,Los Angeles Chargers,LAC,17,FINAL,SoFi Stadium
+2026_pre_DAL_SEA,2026,preseason,2,2026-08-15,2026-08-16T00:00Z,Dallas Cowboys,DAL,17,Seattle Seahawks,SEA,7,FINAL,Lumen Field
+2026_pre_LV_HOU,2026,preseason,3,2026-08-20,2026-08-21T00:00Z,Las Vegas Raiders,LV,22,Houston Texans,HOU,20,FINAL,Reliant Stadium
+2026_pre_SF_LAC,2026,preseason,3,2026-08-20,2026-08-21T02:00Z,San Francisco 49ers,SF,41,Los Angeles Chargers,LAC,17,FINAL,SoFi Stadium
 2026_pre_NYJ_PIT,2026,preseason,3,2026-08-21,2026-08-21T23:00Z,New York Jets,NYJ,17,Pittsburgh Steelers,PIT,0,FINAL,Acrisure Stadium
 2026_pre_CAR_JAX,2026,preseason,3,2026-08-21,2026-08-21T23:30Z,Carolina Panthers,CAR,34,Jacksonville Jaguars,JAX,17,FINAL,EverBank Stadium
-2026_pre_GB_DEN,2026,preseason,3,2026-08-22,2026-08-22T01:00Z,Green Bay Packers,GB,33,Denver Broncos,DEN,13,FINAL,Empower Field at Mile High
-2026_pre_WSH_DET,2026,preseason,3,2026-08-22,2026-08-22T16:00Z,WSH,WSH,13,Detroit Lions,DET,17,FINAL,Ford Field
+2026_pre_GB_DEN,2026,preseason,3,2026-08-21,2026-08-22T01:00Z,Green Bay Packers,GB,33,Denver Broncos,DEN,13,FINAL,Empower Field at Mile High
+2026_pre_WAS_DET,2026,preseason,3,2026-08-22,2026-08-22T16:00Z,Washington Commanders,WAS,13,Detroit Lions,DET,17,FINAL,Ford Field
 2026_pre_ATL_IND,2026,preseason,3,2026-08-22,2026-08-22T17:00Z,Atlanta Falcons,ATL,34,Indianapolis Colts,IND,6,FINAL,Lucas Oil Stadium
 2026_pre_BAL_MIN,2026,preseason,3,2026-08-22,2026-08-22T17:00Z,Baltimore Ravens,BAL,13,Minnesota Vikings,MIN,3,FINAL,U.S. Bank Stadium
 2026_pre_BUF_CLE,2026,preseason,3,2026-08-22,2026-08-22T17:00Z,Buffalo Bills,BUF,31,Cleveland Browns,CLE,7,FINAL,Huntington Bank Field
-2026_pre_NO_LAR,2026,preseason,3,2026-08-22,2026-08-22T20:00Z,New Orleans Saints,NO,0,LAR,LAR,34,FINAL,SoFi Stadium
+2026_pre_NO_LA,2026,preseason,3,2026-08-22,2026-08-22T20:00Z,New Orleans Saints,NO,0,Los Angeles Rams,LA,34,FINAL,SoFi Stadium
 2026_pre_NYG_MIA,2026,preseason,3,2026-08-22,2026-08-22T20:00Z,New York Giants,NYG,26,Miami Dolphins,MIA,3,FINAL,Hard Rock Stadium
 2026_pre_CHI_CIN,2026,preseason,3,2026-08-22,2026-08-22T23:00Z,Chicago Bears,CHI,9,Cincinnati Bengals,CIN,27,FINAL,Paycor Stadium
 2026_pre_PHI_NE,2026,preseason,3,2026-08-22,2026-08-22T23:00Z,Philadelphia Eagles,PHI,21,New England Patriots,NE,24,FINAL,Gillette Stadium
 2026_pre_KC_TB,2026,preseason,3,2026-08-22,2026-08-22T23:30Z,Kansas City Chiefs,KC,15,Tampa Bay Buccaneers,TB,16,FINAL,Raymond James Stadium
-2026_pre_DAL_ARI,2026,preseason,3,2026-08-23,2026-08-23T02:00Z,Dallas Cowboys,DAL,34,Arizona Cardinals,ARI,13,FINAL,State Farm Stadium
-2026_pre_SEA_TEN,2026,preseason,3,2026-08-24,2026-08-24T00:00Z,Seattle Seahawks,SEA,16,Tennessee Titans,TEN,19,FINAL,Nissan Stadium
+2026_pre_DAL_ARI,2026,preseason,3,2026-08-22,2026-08-23T02:00Z,Dallas Cowboys,DAL,34,Arizona Cardinals,ARI,13,FINAL,State Farm Stadium
+2026_pre_SEA_TEN,2026,preseason,3,2026-08-23,2026-08-24T00:00Z,Seattle Seahawks,SEA,16,Tennessee Titans,TEN,19,FINAL,Nissan Stadium
 2026_pre_PIT_BUF,2026,preseason,4,2026-08-27,2026-08-27T23:00Z,Pittsburgh Steelers,PIT,27,Buffalo Bills,BUF,28,FINAL,Highmark Stadium
-2026_pre_NE_CLE,2026,preseason,4,2026-08-28,2026-08-28T00:00Z,New England Patriots,NE,13,Cleveland Browns,CLE,37,FINAL,Huntington Bank Field
-2026_pre_SF_LV,2026,preseason,4,2026-08-28,2026-08-28T00:00Z,San Francisco 49ers,SF,18,Las Vegas Raiders,LV,12,FINAL,Allegiant Stadium
-2026_pre_LAR_LAC,2026,preseason,4,2026-08-28,2026-08-28T02:00Z,LAR,LAR,20,Los Angeles Chargers,LAC,18,FINAL,SoFi Stadium
-2026_pre_WSH_BAL,2026,preseason,4,2026-08-28,2026-08-28T22:00Z,WSH,WSH,3,Baltimore Ravens,BAL,41,FINAL,M&T Bank Stadium
+2026_pre_NE_CLE,2026,preseason,4,2026-08-27,2026-08-28T00:00Z,New England Patriots,NE,13,Cleveland Browns,CLE,37,FINAL,Huntington Bank Field
+2026_pre_SF_LV,2026,preseason,4,2026-08-27,2026-08-28T00:00Z,San Francisco 49ers,SF,18,Las Vegas Raiders,LV,12,FINAL,Allegiant Stadium
+2026_pre_LA_LAC,2026,preseason,4,2026-08-27,2026-08-28T02:00Z,Los Angeles Rams,LA,20,Los Angeles Chargers,LAC,18,FINAL,SoFi Stadium
+2026_pre_WAS_BAL,2026,preseason,4,2026-08-28,2026-08-28T22:00Z,Washington Commanders,WAS,3,Baltimore Ravens,BAL,41,FINAL,M&T Bank Stadium
 2026_pre_ATL_MIA,2026,preseason,4,2026-08-28,2026-08-28T23:00Z,Atlanta Falcons,ATL,17,Miami Dolphins,MIA,12,FINAL,Hard Rock Stadium
 2026_pre_HOU_CAR,2026,preseason,4,2026-08-28,2026-08-28T23:00Z,Houston Texans,HOU,13,Carolina Panthers,CAR,16,FINAL,Bank of America Stadium
 2026_pre_NYG_NYJ,2026,preseason,4,2026-08-28,2026-08-28T23:30Z,New York Giants,NYG,23,New York Jets,NYJ,6,FINAL,MetLife Stadium
 2026_pre_TB_JAX,2026,preseason,4,2026-08-28,2026-08-28T23:30Z,Tampa Bay Buccaneers,TB,0,Jacksonville Jaguars,JAX,19,FINAL,EverBank Stadium
-2026_pre_ARI_GB,2026,preseason,4,2026-08-29,2026-08-29T00:00Z,Arizona Cardinals,ARI,38,Green Bay Packers,GB,42,FINAL,Lambeau Field
-2026_pre_CIN_PHI,2026,preseason,4,2026-08-29,2026-08-29T00:00Z,Cincinnati Bengals,CIN,30,Philadelphia Eagles,PHI,13,FINAL,Lincoln Financial Field
-2026_pre_NO_DAL,2026,preseason,4,2026-08-29,2026-08-29T00:00Z,New Orleans Saints,NO,27,Dallas Cowboys,DAL,24,FINAL,AT&T Stadium
-2026_pre_SEA_KC,2026,preseason,4,2026-08-29,2026-08-29T00:00Z,Seattle Seahawks,SEA,9,Kansas City Chiefs,KC,9,FINAL,Arrowhead Stadium
-2026_pre_MIN_DEN,2026,preseason,4,2026-08-29,2026-08-29T01:00Z,Minnesota Vikings,MIN,6,Denver Broncos,DEN,34,FINAL,Empower Field at Mile High
+2026_pre_ARI_GB,2026,preseason,4,2026-08-28,2026-08-29T00:00Z,Arizona Cardinals,ARI,38,Green Bay Packers,GB,42,FINAL,Lambeau Field
+2026_pre_CIN_PHI,2026,preseason,4,2026-08-28,2026-08-29T00:00Z,Cincinnati Bengals,CIN,30,Philadelphia Eagles,PHI,13,FINAL,Lincoln Financial Field
+2026_pre_NO_DAL,2026,preseason,4,2026-08-28,2026-08-29T00:00Z,New Orleans Saints,NO,27,Dallas Cowboys,DAL,24,FINAL,AT&T Stadium
+2026_pre_SEA_KC,2026,preseason,4,2026-08-28,2026-08-29T00:00Z,Seattle Seahawks,SEA,9,Kansas City Chiefs,KC,9,FINAL,Arrowhead Stadium
+2026_pre_MIN_DEN,2026,preseason,4,2026-08-28,2026-08-29T01:00Z,Minnesota Vikings,MIN,6,Denver Broncos,DEN,34,FINAL,Empower Field at Mile High
 2026_pre_DET_IND,2026,preseason,4,2026-08-29,2026-08-29T17:00Z,Detroit Lions,DET,25,Indianapolis Colts,IND,16,FINAL,Lucas Oil Stadium
 2026_pre_CHI_TEN,2026,preseason,4,2026-08-29,2026-08-29T22:00Z,Chicago Bears,CHI,24,Tennessee Titans,TEN,15,FINAL,Nissan Stadium
 2026_01_NE_SEA,2026,regular,1,2026-09-09,2026-09-10T00:20:00Z,New England Patriots,NE,10,Seattle Seahawks,SEA,13,FINAL,Lumen Field

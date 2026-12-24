@@ -1,8 +1,10 @@
 """Validation for the all-2026 NFL games dataset (data/2026/games/)."""
 import csv
+import datetime
 import hashlib
 import json
 import pathlib
+from zoneinfo import ZoneInfo
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 GAMES_DIR = REPO_ROOT / "data" / "2026" / "games"
@@ -90,6 +92,27 @@ def test_calendar_2026_all_nfl_games():
     sb = [r for r in post if r["week"] == "22"]
     assert len(sb) == 1
     assert sb[0]["gameday"] == "2026-02-08"
+
+
+def test_calendar_preseason_et_dates_and_codes():
+    rows = _rows("nfl_2026_calendar_all_games.csv")
+    regular = [r for r in rows if r["season_type"] == "regular"]
+    preseason = [r for r in rows if r["season_type"] == "preseason"]
+    reg_abbr = {a for r in regular for a in (r["away_abbr"], r["home_abbr"])}
+    pre_abbr = {a for r in preseason for a in (r["away_abbr"], r["home_abbr"])}
+    assert pre_abbr <= reg_abbr
+    assert "LAR" not in pre_abbr
+    assert "WSH" not in pre_abbr
+    et = ZoneInfo("America/New_York")
+    for row in preseason:
+        utc = datetime.datetime.fromisoformat(row["kickoff_utc"].replace("Z", "+00:00"))
+        assert row["gameday"] == utc.astimezone(et).strftime("%Y-%m-%d")
+        if row["status"] != "FINAL":
+            assert row["away_score"] == ""
+            assert row["home_score"] == ""
+    for row in regular:
+        assert row["game_id"].startswith("2026_")
+        assert row["week"].isdigit()
 
 
 def test_meta_sha256_matches_files():

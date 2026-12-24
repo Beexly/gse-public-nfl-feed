@@ -12,8 +12,8 @@ It intentionally contains **zero** proprietary prediction models, **zero** paid 
 
 - `data/2026/csv/*.csv` - 3 factual public-domain post-game CSV tables (`factual_2026_nfl_standings.csv`, `factual_2026_week11_scores.csv`, `factual_2026_week12_holiday_scores.csv`).
 - `data/2026/latest/master_dataset.json` - Consolidated 2026 post-game master JSON feed (3 factual tables, 50 rows, active NFL Week 12).
-- `data/2026/games/` - Complete zero-market 2026 NFL games dataset: `nfl_2026_all_games.csv` (272 regular-season games, weeks 1-18), `nfl_2026_calendar_all_games.csv` (all 334 NFL games in calendar 2026: 49 preseason + 272 regular + 13 2025 postseason played in Jan/Feb 2026), `nfl_2026_standings.csv` (computed from final scores only), `nfl_2026_week_summary.csv`, `nfl_2026_all_games_meta.json` (counts, checks, sha256).
-- `workers/build_nfl_2026_games.py` - Regenerates `data/2026/games/` from nflverse games.parquet plus ESPN preseason scores (`python workers/build_nfl_2026_games.py --download`).
+- `data/2026/games/` - Complete zero-market 2026 NFL games dataset: `nfl_2026_all_games.csv` (272 regular-season games, weeks 1-18), `nfl_2026_calendar_all_games.csv` (all 334 NFL games of the 2026 league year: 49 preseason + 272 regular, weeks 17-18 dated Jan 2027, + 13 2025 postseason played in Jan/Feb 2026), `nfl_2026_standings.csv` (computed from final scores only), `nfl_2026_week_summary.csv`, `nfl_2026_all_games_meta.json` (counts, checks, sha256).
+- `workers/build_nfl_2026_games.py` - Regenerates `data/2026/games/` from nflverse games.parquet plus ESPN preseason scores. Requires `pandas` and `pyarrow` (`pip install pandas pyarrow`), then `python workers/build_nfl_2026_games.py --download`.
 - `dataset/gse_2026_nfl_postgame_master_dataset.json` - Canonical copy of the consolidated master JSON feed.
 - `sql/001_gse_nfl_postgame_neon_schema.sql` - Bitemporal PostgreSQL schema for Neon (`gse_nfl_stats`).
 - `workers/sync_nfl_postgame_to_neon_r2.py` - Dataset validator and optional Neon / Cloudflare R2 / Vercel ISR sync worker.
@@ -64,7 +64,7 @@ In public CI or local runs without sync secrets configured, `--validate-if-uncon
 | File | Rows | Content |
 |---|---|---|
 | `nfl_2026_all_games.csv` | 272 | Every 2026 regular-season game, weeks 1-18: 224 finals through 2026-12-21, 48 scheduled from 2026-12-24 |
-| `nfl_2026_calendar_all_games.csv` | 334 | Every NFL game in calendar 2026: 49 preseason + 272 regular + 13 2025 postseason |
+| `nfl_2026_calendar_all_games.csv` | 334 | Every NFL game of the 2026 league year: 49 preseason + 272 regular (weeks 1-18; weeks 17-18 kick off in Jan 2027) + 13 2025 postseason (Jan/Feb 2026); `gameday` is the Eastern Time calendar date |
 | `nfl_2026_standings.csv` | 32 | Standings computed from final scores only (W-L-T, PF, PA, PD, win pct) |
 | `nfl_2026_week_summary.csv` | 18 | Per-week games, finals, points, first/last gameday |
 | `nfl_2026_all_games_meta.json` | 1 | Counts, integrity checks, sha256 per CSV, source URL |

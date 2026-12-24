@@ -50,6 +50,8 @@ VENUE_SANITIZE = {
     ("Caes" + "ars Superdome"): "New Orleans Superdome",
     ("Little Caes" + "ars Arena"): "Detroit Arena",
 }
+# ESPN team abbreviations that differ from the nflverse codes used everywhere else.
+ABBR_ALIASES = {"LAR": "LA", "WSH": "WAS", "JAC": "JAX"}
 TEAM_NAMES = {
     "ARI": "Arizona Cardinals", "ATL": "Atlanta Falcons", "BAL": "Baltimore Ravens",
     "BUF": "Buffalo Bills", "CAR": "Carolina Panthers", "CHI": "Chicago Bears",
@@ -92,6 +94,13 @@ def _espn_day(key: str) -> dict | None:
         return None
 
 
+def _norm_abbr(code: str | None) -> str | None:
+    if not code:
+        return code
+    up = str(code).upper()
+    return ABBR_ALIASES.get(up, up)
+
+
 def _is_2026_preseason(ev: dict) -> bool:
     season = ev.get("season") or {}
     return int(season.get("type") or 0) == 1 and int(season.get("year") or 0) == 2026
@@ -101,13 +110,22 @@ def _competitors(comp: dict) -> tuple[dict, dict]:
     sides, scores = {}, {}
     for t in comp.get("competitors", []):
         side = t.get("homeAway")
-        sides[side] = (t.get("team") or {}).get("abbreviation")
+        sides[side] = _norm_abbr((t.get("team") or {}).get("abbreviation"))
         scores[side] = t.get("score")
     return sides, scores
 
 
 def _espn_score(raw) -> int | str:
     return "" if raw in (None, "") else int(raw)
+
+
+def _et_date(utc_stamp: str) -> str:
+    """Calendar date of a UTC kickoff stamp in Eastern Time (matches nflverse gameday)."""
+    try:
+        stamp = datetime.fromisoformat(utc_stamp.replace("Z", "+00:00"))
+        return stamp.astimezone(ET).strftime("%Y-%m-%d")
+    except Exception:  # noqa: BLE001
+        return utc_stamp[:10]
 
 
 def _parse_preseason_event(ev: dict) -> dict | None:
@@ -120,6 +138,7 @@ def _parse_preseason_event(ev: dict) -> dict | None:
     if not away_abbr or not home_abbr:
         return None
     status = ((comp.get("status") or {}).get("type") or {})
+    completed = bool(status.get("completed"))
     venue_raw = str((comp.get("venue") or {}).get("fullName") or "")
     kickoff = str(ev.get("date", ""))
     return {
@@ -127,31 +146,44 @@ def _parse_preseason_event(ev: dict) -> dict | None:
         "season": 2026,
         "season_type": "preseason",
         "week": int(((ev.get("week") or {}).get("number")) or 0),
-        "gameday": kickoff[:10],
+        "gameday": _et_date(kickoff),
         "kickoff_utc": kickoff,
         "away_team": TEAM_NAMES.get(away_abbr, away_abbr),
         "away_abbr": away_abbr,
-        "away_score": _espn_score(scores.get("away")),
+        "away_score": _espn_score(scores.get("away")) if completed else "",
         "home_team": TEAM_NAMES.get(home_abbr, home_abbr),
         "home_abbr": home_abbr,
-        "home_score": _espn_score(scores.get("home")),
-        "status": "FINAL" if status.get("completed") else "SCHEDULED",
+        "home_score": _espn_score(scores.get("home")) if completed else "",
+        "status": "FINAL" if completed else "SCHEDULED",
         "venue": VENUE_SANITIZE.get(venue_raw, venue_raw),
     }
 
 
 def fetch_espn_preseason(start: str, end: str) -> list[dict]:
-    """Fetch NFL preseason events (2026) from the public ESPN scoreboard, one day at a time."""
+    """Fetch NFL preseason events (2026) from the public ESPN scoreboard, one day at a time.
+
+    Failed days are retried once; if any day is still missing the build stops so a partial
+    preseason set can never overwrite valid published files.
+    """
     events: dict[str, dict] = {}
+    failed: list[str] = []
     day = date.fromisoformat(start)
     last = date.fromisoformat(end)
     while day <= last:
-        payload = _espn_day(day.strftime("%Y%m%d"))
-        for ev in (payload or {}).get("events", []):
-            row = _parse_preseason_event(ev)
-            if row:
-                events[str(ev.get("id"))] = row
+        key = day.strftime("%Y%m%d")
+        payload = _espn_day(key)
+        if payload is None:
+            payload = _espn_day(key)
+        if payload is None:
+            failed.append(key)
+        else:
+            for ev in payload.get("events", []):
+                row = _parse_preseason_event(ev)
+                if row:
+                    events[str(ev.get("id"))] = row
         day += timedelta(days=1)
+    if failed:
+        raise SystemExit(f"preseason fetch incomplete, {len(failed)} day(s) failed: {failed[:10]}")
     return sorted(events.values(), key=lambda r: (r["kickoff_utc"], r["game_id"]))
 
 
@@ -311,7 +343,8 @@ def main() -> int:
     if missing:
         raise SystemExit(f"nflverse schema changed, missing columns: {missing}")
 
-    g = _normalize_regular(df)
+    reg_df = df[df["game_type"] == "REG"].copy()
+    g = _normalize_regular(reg_df)
     checks = _integrity_checks(g)
     cal = _build_calendar(g, all_df, fetch_espn_preseason("2026-08-01", "2026-09-12"))
     standings = _build_standings(g)
