@@ -1,0 +1,33 @@
+team,abbr,gp,w,l,t,pf,pa,pd,win_pct
+San Francisco 49ers,SF,14,13,1,0,427,279,148,0.9286
+Buffalo Bills,BUF,14,12,2,0,424,309,115,0.8571
+Chicago Bears,CHI,14,11,3,0,385,298,87,0.7857
+Detroit Lions,DET,14,11,3,0,401,319,82,0.7857
+Denver Broncos,DEN,14,11,3,0,337,299,38,0.7857
+Jacksonville Jaguars,JAX,14,10,4,0,376,233,143,0.7143
+Minnesota Vikings,MIN,14,10,4,0,278,228,50,0.7143
+Seattle Seahawks,SEA,14,9,5,0,339,232,107,0.6429
+Kansas City Chiefs,KC,14,9,5,0,338,239,99,0.6429
+Cincinnati Bengals,CIN,14,9,5,0,377,316,61,0.6429
+Pittsburgh Steelers,PIT,14,8,5,1,276,256,20,0.6071
+New York Giants,NYG,14,8,5,1,314,328,-14,0.6071
+Los Angeles Rams,LA,14,8,6,0,326,267,59,0.5714
+Carolina Panthers,CAR,14,8,6,0,406,374,32,0.5714
+Green Bay Packers,GB,14,8,6,0,337,314,23,0.5714
+New England Patriots,NE,14,8,6,0,314,306,8,0.5714
+Cleveland Browns,CLE,14,8,6,0,268,280,-12,0.5714
+Washington Commanders,WAS,14,6,7,1,308,328,-20,0.4643
+Houston Texans,HOU,14,5,9,0,324,296,28,0.3571
+Tampa Bay Buccaneers,TB,14,5,9,0,316,323,-7,0.3571
+Dallas Cowboys,DAL,14,5,9,0,408,417,-9,0.3571
+New York Jets,NYJ,14,5,9,0,301,328,-27,0.3571
+Las Vegas Raiders,LV,14,5,9,0,339,412,-73,0.3571
+Baltimore Ravens,BAL,14,4,9,1,310,366,-56,0.3214
+Indianapolis Colts,IND,14,4,10,0,282,351,-69,0.2857
+New Orleans Saints,NO,14,4,10,0,311,381,-70,0.2857
+Atlanta Falcons,ATL,14,4,10,0,262,354,-92,0.2857
+Philadelphia Eagles,PHI,14,4,10,0,261,366,-105,0.2857
+Arizona Cardinals,ARI,14,4,10,0,261,423,-162,0.2857
+Tennessee Titans,TEN,14,3,11,0,288,392,-104,0.2143
+Los Angeles Chargers,LAC,14,2,12,0,252,370,-118,0.1429
+Miami Dolphins,MIA,14,1,13,0,209,371,-162,0.0714
