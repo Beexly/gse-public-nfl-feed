@@ -1,0 +1,85 @@
+{
+ "schema": "gse.nfl_2026_all_games.v1",
+ "generated_at_utc": "2026-12-24T08:13:14Z",
+ "season": 2026,
+ "source": "nflverse games.parquet (CC-BY 4.0)",
+ "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
+ "zero_market": true,
+ "market_columns_dropped": [
+  "away_moneyline",
+  "home_moneyline",
+  "spread_line",
+  "away_spread_odds",
+  "home_spread_odds",
+  "total_line",
+  "under_odds",
+  "over_odds"
+ ],
+ "checks": {
+  "games_total": 272,
+  "games_final": 224,
+  "games_scheduled": 48,
+  "weeks": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "weeks_count": 18,
+  "unique_game_ids": true,
+  "teams": 32,
+  "games_per_team_min": 17,
+  "games_per_team_max": 17,
+  "all_teams_17_games": true,
+  "duplicate_matchups": 0,
+  "market_column_leaks": 0,
+  "last_final_gameday": "2026-12-21",
+  "first_scheduled_gameday": "2026-12-24"
+ },
+ "calendar_counts": {
+  "preseason": 49,
+  "regular": 272,
+  "postseason_2025_played_in_2026": 13,
+  "total": 334
+ },
+ "files": {
+  "nfl_2026_all_games": {
+   "path": "data/2026/games/nfl_2026_all_games.csv",
+   "rows": 272,
+   "bytes": 64619,
+   "sha256": "0086d5af8c76120d1ca940817aea270fbb9605bb18d0394ca4e32784b1c77224"
+  },
+  "nfl_2026_calendar_all_games": {
+   "path": "data/2026/games/nfl_2026_calendar_all_games.csv",
+   "rows": 334,
+   "bytes": 45340,
+   "sha256": "e410736b9636d5926db916814b113900e1757d7d224e9a80f2eccc1ed4ccef3d"
+  },
+  "nfl_2026_standings": {
+   "path": "data/2026/games/nfl_2026_standings.csv",
+   "rows": 32,
+   "bytes": 1622,
+   "sha256": "cbbc5c9df174b79dc1e706589382a07017c0cc12e2dd209ea42880fb70992638"
+  },
+  "nfl_2026_week_summary": {
+   "path": "data/2026/games/nfl_2026_week_summary.csv",
+   "rows": 18,
+   "bytes": 700,
+   "sha256": "5163503e6feebb5fc1a0624ca71f1b708bff4015b4ff44f3bdd4016acc0b2c0d"
+  }
+ }
+}
