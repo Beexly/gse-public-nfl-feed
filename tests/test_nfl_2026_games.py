@@ -36,7 +36,8 @@ def test_all_2026_regular_season_games_complete():
     # 224 finals (weeks 1-15 through 2026-12-21) + 48 scheduled from 2026-12-24
     finals = [r for r in rows if r["is_final"] == "True"]
     scheduled = [r for r in rows if r["is_final"] == "False"]
-    assert len(finals) == 224 and len(scheduled) == 48
+    assert len(finals) == 224
+    assert len(scheduled) == 48
     assert max(r["gameday"] for r in finals) == "2026-12-21"
     assert min(r["gameday"] for r in scheduled) == "2026-12-24"
     assert scheduled[0]["game_id"] == "2026_16_HOU_PHI"
@@ -87,7 +88,8 @@ def test_calendar_2026_all_nfl_games():
     post = [r for r in rows if r["season_type"] == "postseason"]
     assert {r["week"] for r in post} == {"19", "20", "21", "22"}
     sb = [r for r in post if r["week"] == "22"]
-    assert len(sb) == 1 and sb[0]["gameday"] == "2026-02-08"
+    assert len(sb) == 1
+    assert sb[0]["gameday"] == "2026-02-08"
 
 
 def test_meta_sha256_matches_files():
