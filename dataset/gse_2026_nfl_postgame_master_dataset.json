@@ -1,12 +1,12 @@
 {
-  "schema_version": "2026.12.27-wk16_sun_early-v1",
-  "generated_at_utc": "2026-12-28T00:07:51Z",
+  "schema_version": "2026.12.27-wk16_sun_late-v1",
+  "generated_at_utc": "2026-12-28T00:17:22Z",
   "entity": "Galaxy Sports Network LLC (DBA Galaxy Sports Edge)",
   "domain": "https://galaxysportsedge.com",
   "nfl_season": 2026,
   "active_nfl_week": 16,
-  "window_tag": "WK16_SUN_EARLY",
-  "upcoming_slate_note": "Week 16 in progress (12/16 finals recorded; 4 remaining from 2026-12-27).",
+  "window_tag": "WK16_SUN_LATE",
+  "upcoming_slate_note": "Week 16 in progress (13/16 finals recorded; 3 remaining from 2026-12-27).",
   "governance_invariants": {
     "zero_bookmaker_anchoring": true,
     "conviction_format": "integer XX/100 only (no % confidence badges)",
@@ -19,7 +19,7 @@
   "tables": {
     "factual_2026_nfl_standings": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2026-12-28T00:07:51Z",
+      "as_of": "2026-12-28T00:17:22Z",
       "columns": [
         "conference",
         "division",
@@ -158,11 +158,11 @@
           "AFC South",
           "Tennessee Titans",
           "3",
-          "11",
+          "12",
           "0",
-          "288",
-          "392",
-          "-104"
+          "298",
+          "408",
+          "-110"
         ],
         [
           "AFC",
@@ -190,12 +190,12 @@
           "AFC",
           "AFC West",
           "Las Vegas Raiders",
-          "5",
+          "6",
           "9",
           "0",
-          "339",
-          "412",
-          "-73"
+          "355",
+          "422",
+          "-67"
         ],
         [
           "AFC",
@@ -566,7 +566,7 @@
     },
     "factual_2026_active_week_scores": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2026-12-28T00:07:51Z",
+      "as_of": "2026-12-28T00:17:22Z",
       "columns": [
         "week",
         "day",
@@ -716,11 +716,11 @@
           "Sun",
           "2026-12-27",
           "4:05PM",
-          "SCHEDULED",
+          "FINAL",
           "Tennessee Titans",
-          "",
+          "10",
           "Las Vegas Raiders",
-          ""
+          "16"
         ],
         [
           "16",
@@ -897,12 +897,12 @@
         "conference": "AFC",
         "division": "AFC South",
         "wins": 3,
-        "losses": 11,
+        "losses": 12,
         "ties": 0,
-        "win_pct": 0.214,
-        "pf": 288,
-        "pa": 392,
-        "pd": -104
+        "win_pct": 0.2,
+        "pf": 298,
+        "pa": 408,
+        "pd": -110
       },
       {
         "team": "Denver Broncos",
@@ -932,13 +932,13 @@
         "team": "Las Vegas Raiders",
         "conference": "AFC",
         "division": "AFC West",
-        "wins": 5,
+        "wins": 6,
         "losses": 9,
         "ties": 0,
-        "win_pct": 0.357,
-        "pf": 339,
-        "pa": 412,
-        "pd": -73
+        "win_pct": 0.4,
+        "pf": 355,
+        "pa": 422,
+        "pd": -67
       },
       {
         "team": "Los Angeles Chargers",
@@ -1485,11 +1485,11 @@
         "day": "Sun",
         "date": "2026-12-27",
         "time_et": "4:05PM",
-        "status": "SCHEDULED",
+        "status": "FINAL",
         "visitor": "Tennessee Titans",
-        "visitor_pts": null,
+        "visitor_pts": 10,
         "home": "Las Vegas Raiders",
-        "home_pts": null
+        "home_pts": 16
       },
       {
         "week": 16,
@@ -1525,13 +1525,13 @@
         "home_pts": null
       }
     ],
-    "window_tag": "WK16_SUN_EARLY",
+    "window_tag": "WK16_SUN_LATE",
     "games_sha256": {
-      "nfl_2026_all_games": "41721032615cd7a66854d576e62ce6d16949592f319ba76ad9af9cc64c88588a",
-      "nfl_2026_calendar_all_games": "100c01bf500628ea6b6c564510052adb61a77dccc247fd920ce098f1283b72a4",
-      "nfl_2026_standings": "b0d6fbdc05846dbe9e79e4eb7c35a05ff93f8fcf81818756ae6b1274a2d3313d",
-      "nfl_2026_week_summary": "04dfeb5c5b81c43e6bd878da864cc0e769637f67e3838caffc687712705b3ccf"
+      "nfl_2026_all_games": "117d596d98c5ef80b9eb2f2fb227a2b7a3d0eab13db6bbf745d9316e62bab4d3",
+      "nfl_2026_calendar_all_games": "64b0389d6560915ab60d34ced0b3af2f149919cd7bca4f01aacbdade32812a21",
+      "nfl_2026_standings": "a897946b9242ff3fe1cdbe23bdea4c52eb1e743c9c230a7e0cf524cea5ee26f8",
+      "nfl_2026_week_summary": "98f5639ae80fb3b3942dc668d6f8e8a636ef10718109d09ee58a9d81a76c4e8b"
     },
-    "as_of": "2026-12-28T00:07:51Z"
+    "as_of": "2026-12-28T00:17:22Z"
   }
 }
