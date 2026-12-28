@@ -11,14 +11,16 @@ It intentionally contains **zero** proprietary prediction models, **zero** paid 
 ## Repository Layout
 
 - `data/2026/csv/*.csv` - 3 factual public-domain post-game CSV tables (`factual_2026_nfl_standings.csv`, `factual_2026_week11_scores.csv`, `factual_2026_week12_holiday_scores.csv`).
-- `data/2026/latest/master_dataset.json` - Consolidated 2026 post-game master JSON feed (3 factual tables, 50 rows, active NFL Week 12).
+- `data/2026/latest/master_dataset.json` - Consolidated 2026 post-game master JSON feed (4 factual tables including active week scores, live standings, and preserved Week 11/12 compatibility keys).
 - `data/2026/games/` - Complete zero-market 2026 NFL games dataset: `nfl_2026_all_games.csv` (272 regular-season games, weeks 1-18), `nfl_2026_calendar_all_games.csv` (all 334 NFL games of the 2026 league year: 49 preseason + 272 regular, weeks 17-18 dated Jan 2027, + 13 2025 postseason played in Jan/Feb 2026), `nfl_2026_standings.csv` (computed from final scores only), `nfl_2026_week_summary.csv`, `nfl_2026_all_games_meta.json` (counts, checks, sha256).
 - `workers/build_nfl_2026_games.py` - Regenerates `data/2026/games/` from nflverse games.parquet plus ESPN preseason scores. Requires `pandas` and `pyarrow` (`pip install pandas pyarrow`), then `python workers/build_nfl_2026_games.py --download`.
+- `workers/refresh_master_dataset.py` - Pure stdlib script that additively refreshes `master_dataset.json`, `dataset/gse_2026_nfl_postgame_master_dataset.json`, and `factual_2026_nfl_standings.csv` from `data/2026/games/`, verifying CSV SHA-256 checksums and emitting a real `window_tag`.
 - `dataset/gse_2026_nfl_postgame_master_dataset.json` - Canonical copy of the consolidated master JSON feed.
 - `sql/001_gse_nfl_postgame_neon_schema.sql` - Bitemporal PostgreSQL schema for Neon (`gse_nfl_stats`).
-- `workers/sync_nfl_postgame_to_neon_r2.py` - Dataset validator and optional Neon / Cloudflare R2 / Vercel ISR sync worker.
-- `tests/test_postgame_feed.py` - Automated verification suite for sleep-window enforcement, dataset integrity, and clean-room secret hygiene.
-- `.github/workflows/postgame-nfl-sync.yml` - Window-scoped post-game validation and sync workflow.
+- `workers/sync_nfl_postgame_to_neon_r2.py` - Dataset validator and optional Neon / Cloudflare R2 / Vercel ISR sync worker (supports `--window-tag` and dataset `window_tag`).
+- `tests/test_postgame_feed.py` - Automated verification suite for sleep-window enforcement, dataset integrity, freshness (`<= 72h` in-season), workflow secret isolation, and clean-room hygiene.
+- `.github/workflows/postgame-nfl-sync.yml` - Secret-isolated (`contents: read`) validation and optional sync workflow.
+- `.github/workflows/refresh-public-nfl-data.yml` - Zero-secret (`contents: write`) auto-refresh workflow that rebuilds `data/2026/games/`, additively updates `master_dataset.json`, runs `pytest`, and commits changes back to `main`.
 
 ## Neon 02:30-06:30 America/Chicago Sleep Guard
 
@@ -43,10 +45,10 @@ Exit codes: `0` all configured targets succeeded (or nothing configured with
 flag absent, `3` no sync secrets configured with the flag absent. Log lines are prefixed per target
 (`ISR_`, `NEON_`, `R2_`) and a `TARGETS:` line states what was configured before anything runs.
 
-Note: `window_tag` is currently always `WK<week>_POST_SUN`. Multiple in-week windows (TNF, SNF,
-MNF) collapse onto that tag and the `ON CONFLICT` key is `(table_key, season, nfl_week, window_tag)`,
-so only the last write for a week survives. Pass a real window tag before relying on intra-week
-bitemporality.
+Window tags: `workers/sync_nfl_postgame_to_neon_r2.py` resolves `window_tag` from `--window-tag`,
+then `master_dataset.json["window_tag"]` (emitted by `refresh_master_dataset.py`, e.g.
+`WK16_SUN_EARLY`, `WK16_CHR`, `WK16_SNF`, `WK16_MNF`), falling back to `WK<week>_POST_SUN` only
+when absent.
 
 ## Local Validation
 
@@ -55,7 +57,7 @@ python -m pytest -v
 python workers/sync_nfl_postgame_to_neon_r2.py --validate-if-unconfigured
 ```
 
-In public CI or local runs without sync secrets configured, `--validate-if-unconfigured` validates `data/2026/latest/master_dataset.json` (`3` tables, `50` rows) and exits `0` cleanly without attempting external network sync.
+In public CI or local runs without sync secrets configured, `--validate-if-unconfigured` validates `data/2026/latest/master_dataset.json` and exits `0` cleanly without attempting external network sync.
 
 ## All 2026 NFL Games Dataset
 
@@ -63,7 +65,7 @@ In public CI or local runs without sync secrets configured, `--validate-if-uncon
 
 | File | Rows | Content |
 |---|---|---|
-| `nfl_2026_all_games.csv` | 272 | Every 2026 regular-season game, weeks 1-18: 224 finals through 2026-12-21, 48 scheduled from 2026-12-24 |
+| `nfl_2026_all_games.csv` | 272 | Every 2026 regular-season game, weeks 1-18 (auto-refreshed through the latest completed week) |
 | `nfl_2026_calendar_all_games.csv` | 334 | Every NFL game of the 2026 league year: 49 preseason + 272 regular (weeks 1-18; weeks 17-18 kick off in Jan 2027) + 13 2025 postseason (Jan/Feb 2026); `gameday` is the Eastern Time calendar date |
 | `nfl_2026_standings.csv` | 32 | Standings computed from final scores only (W-L-T, PF, PA, PD, win pct) |
 | `nfl_2026_week_summary.csv` | 18 | Per-week games, finals, points, first/last gameday |

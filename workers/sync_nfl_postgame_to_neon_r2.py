@@ -24,8 +24,9 @@ from zoneinfo import ZoneInfo
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 DEFAULT_DATASET_PATH = REPO_ROOT / "data" / "2026" / "latest" / "master_dataset.json"
-EXPECTED_TOTAL_TABLES = 3
-EXPECTED_TOTAL_ROWS = 50
+MIN_TOTAL_TABLES = 3
+MIN_TOTAL_ROWS = 50
+WINDOW_TAG_RE = re.compile(r"^WK\d{1,2}_[A-Z0-9_]+$")
 
 
 def in_neon_sleep_window(now_utc: datetime.datetime | None = None) -> bool:
@@ -50,24 +51,38 @@ def validate_master_dataset(dataset_path: pathlib.Path = DEFAULT_DATASET_PATH) -
     total_rows = summary.get("total_rows")
     tables = data.get("tables", {})
 
-    if total_tables != EXPECTED_TOTAL_TABLES:
+    if not isinstance(total_tables, int) or total_tables < MIN_TOTAL_TABLES:
         raise ValueError(
-            f"Expected summary_counts.total_tables == {EXPECTED_TOTAL_TABLES}, got {total_tables}"
+            f"Expected summary_counts.total_tables >= {MIN_TOTAL_TABLES}, got {total_tables}"
         )
-    if total_rows != EXPECTED_TOTAL_ROWS:
+    if not isinstance(total_rows, int) or total_rows < MIN_TOTAL_ROWS:
         raise ValueError(
-            f"Expected summary_counts.total_rows == {EXPECTED_TOTAL_ROWS}, got {total_rows}"
+            f"Expected summary_counts.total_rows >= {MIN_TOTAL_ROWS}, got {total_rows}"
         )
-    if len(tables) != EXPECTED_TOTAL_TABLES:
-        raise ValueError(f"Expected {EXPECTED_TOTAL_TABLES} tables, got {len(tables)}")
+    if len(tables) != total_tables:
+        raise ValueError(f"Expected {total_tables} tables matching summary_counts, got {len(tables)}")
 
     actual_rows = sum(len(tbl.get("rows", [])) for tbl in tables.values())
-    if actual_rows != EXPECTED_TOTAL_ROWS:
+    if actual_rows != total_rows:
         raise ValueError(
-            f"Expected {EXPECTED_TOTAL_ROWS} rows across tables, got {actual_rows}"
+            f"Expected {total_rows} rows across tables matching summary_counts, got {actual_rows}"
         )
 
     return data
+
+
+def resolve_window_tag(data: dict, explicit_window_tag: str | None = None) -> str:
+    """Resolve a real bitemporal intra-week window_tag for Neon snapshots.
+
+    Precedence: explicit CLI arg -> dataset["window_tag"] -> WK<week>_POST_SUN fallback.
+    """
+    week = int(data.get("active_nfl_week", 11))
+    candidate = (explicit_window_tag or data.get("window_tag") or "").strip().upper()
+    if candidate:
+        if not WINDOW_TAG_RE.fullmatch(candidate):
+            raise ValueError(f"Invalid window_tag format: {candidate!r}")
+        return candidate
+    return f"WK{week}_POST_SUN"
 
 
 def _http_json(url: str, payload: dict, headers: dict, timeout: int = 20) -> tuple[int, str]:
@@ -120,7 +135,12 @@ def _connect(db_url: str):
     return psycopg2.connect(db_url, **kwargs)  # type: ignore[arg-type]
 
 
-def sync_to_neon(db_url: str, data: dict, schema_sql_path: pathlib.Path | None = None) -> tuple[int, int]:
+def sync_to_neon(
+    db_url: str,
+    data: dict,
+    schema_sql_path: pathlib.Path | None = None,
+    window_tag: str | None = None,
+) -> tuple[int, int]:
     """Apply the schema and upsert the bitemporal post-game tables into Postgres.
 
     Returns (latest_table_count, latest_row_count). The connection string is
@@ -145,8 +165,8 @@ def sync_to_neon(db_url: str, data: dict, schema_sql_path: pathlib.Path | None =
         from psycopg2.extras import Json  # type: ignore
     except ImportError as exc:  # pragma: no cover - environment dependent
         raise RuntimeError("psycopg2 is required for Neon sync") from exc
-    window_tag = "WK%d_POST_SUN" % week
-    snapshot_id = "%d_%s" % (season, window_tag)
+    resolved_window_tag = resolve_window_tag(data, explicit_window_tag=window_tag)
+    snapshot_id = "%d_%s" % (season, resolved_window_tag)
     tables = data["tables"]
     total_rows = sum(len(t.get("rows", [])) for t in tables.values())
 
@@ -172,10 +192,11 @@ def sync_to_neon(db_url: str, data: dict, schema_sql_path: pathlib.Path | None =
                         ingested_at_utc = NOW()
                     """,
                     (
-                        snapshot_id, season, week, window_tag,
+                        snapshot_id, season, week, resolved_window_tag,
                         Json({
                             "schema_version": data.get("schema_version"),
                             "generated_at_utc": data.get("generated_at_utc"),
+                            "window_tag": resolved_window_tag,
                         }),
                         len(tables), total_rows,
                     ),
@@ -196,7 +217,7 @@ def sync_to_neon(db_url: str, data: dict, schema_sql_path: pathlib.Path | None =
                             ingested_at_utc = NOW()
                         """,
                         (
-                            key, season, week, window_tag,
+                            key, season, week, resolved_window_tag,
                             tbl.get("source_url", ""), tbl.get("as_of", ""),
                             Json(tbl.get("columns", [])), Json(tbl.get("rows", [])),
                             len(tbl.get("rows", [])),
@@ -330,13 +351,20 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="Validate dataset and exit 0 cleanly when sync secrets are absent or inside sleep window.",
     )
+    parser.add_argument(
+        "--window-tag",
+        default=None,
+        help="Optional explicit bitemporal window_tag (e.g. WK16_SUN_EARLY, WK16_SNF, WK16_MNF).",
+    )
     args = parser.parse_args(argv)
 
     data = validate_master_dataset(args.dataset)
+    resolved_window_tag = resolve_window_tag(data, explicit_window_tag=args.window_tag)
     print(
         f"VALIDATED: {data['summary_counts']['total_tables']} tables, "
         f"{data['summary_counts']['total_rows']} rows, "
-        f"active_nfl_week={data.get('active_nfl_week')}."
+        f"active_nfl_week={data.get('active_nfl_week')}, "
+        f"window_tag={resolved_window_tag}."
     )
 
     if in_neon_sleep_window():
@@ -381,7 +409,7 @@ def main(argv: list[str] | None = None) -> int:
     if targets["neon"]:
         assert db_url
         try:
-            n_tables, n_rows = sync_to_neon(db_url, data)
+            n_tables, n_rows = sync_to_neon(db_url, data, window_tag=resolved_window_tag)
             print(f"NEON_UPSERT_OK: latest_tables={n_tables} latest_rows={n_rows}")
         except Exception as exc:  # noqa: BLE001
             print("NEON_FAILED: %s" % exc)
