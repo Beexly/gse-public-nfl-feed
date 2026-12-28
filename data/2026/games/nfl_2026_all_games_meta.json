@@ -58,25 +58,25 @@
  },
  "files": {
   "nfl_2026_all_games": {
-   "path": "data\\2026\\games\\nfl_2026_all_games.csv",
+   "path": "data/2026/games/nfl_2026_all_games.csv",
    "rows": 272,
    "bytes": 64949,
    "sha256": "41721032615cd7a66854d576e62ce6d16949592f319ba76ad9af9cc64c88588a"
   },
   "nfl_2026_calendar_all_games": {
-   "path": "data\\2026\\games\\nfl_2026_calendar_all_games.csv",
+   "path": "data/2026/games/nfl_2026_calendar_all_games.csv",
    "rows": 334,
    "bytes": 45424,
    "sha256": "100c01bf500628ea6b6c564510052adb61a77dccc247fd920ce098f1283b72a4"
   },
   "nfl_2026_standings": {
-   "path": "data\\2026\\games\\nfl_2026_standings.csv",
+   "path": "data/2026/games/nfl_2026_standings.csv",
    "rows": 32,
    "bytes": 1604,
    "sha256": "b0d6fbdc05846dbe9e79e4eb7c35a05ff93f8fcf81818756ae6b1274a2d3313d"
   },
   "nfl_2026_week_summary": {
-   "path": "data\\2026\\games\\nfl_2026_week_summary.csv",
+   "path": "data/2026/games/nfl_2026_week_summary.csv",
    "rows": 18,
    "bytes": 703,
    "sha256": "04dfeb5c5b81c43e6bd878da864cc0e769637f67e3838caffc687712705b3ccf"

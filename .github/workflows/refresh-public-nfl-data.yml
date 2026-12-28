@@ -34,7 +34,8 @@ jobs:
           python-version: "3.11"
 
       - name: Install pinned refresh dependencies
-        run: pip install --only-binary :all: "pandas==3.1.1" "pyarrow==25.0.1" "pytest==9.2.0"
+        run: |
+          pip install --only-binary :all: "pandas==3.1.1" "pyarrow==25.0.1" "pytest==9.2.0"
 
       - name: Rebuild zero-market 2026 NFL games dataset
         run: python workers/build_nfl_2026_games.py --download

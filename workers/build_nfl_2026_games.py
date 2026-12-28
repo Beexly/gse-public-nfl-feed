@@ -328,7 +328,7 @@ def _build_week_summary(g: pd.DataFrame) -> pd.DataFrame:
 def write_csv(df: pd.DataFrame, path: Path) -> dict:
     path.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(path, index=False, lineterminator="\n")
-    return {"path": str(path.relative_to(REPO)), "rows": int(len(df)), "bytes": path.stat().st_size,
+    return {"path": path.relative_to(REPO).as_posix(), "rows": int(len(df)), "bytes": path.stat().st_size,
             "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
 
 
