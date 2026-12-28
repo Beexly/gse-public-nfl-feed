@@ -125,6 +125,7 @@ def test_meta_sha256_matches_files():
     assert meta["checks"]["market_column_leaks"] == 0
     assert meta["calendar_counts"] == {"preseason": 49, "regular": 272, "postseason_2025_played_in_2026": 13, "total": 334}
     for name, info in meta["files"].items():
+        assert "\\" not in info["path"], f"Non-POSIX path separator in meta for {name}: {info['path']}"
         path = REPO_ROOT / info["path"]
         assert path.is_file(), name
         assert hashlib.sha256(path.read_bytes()).hexdigest() == info["sha256"], name
