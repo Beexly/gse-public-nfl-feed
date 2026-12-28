@@ -1,6 +1,6 @@
 {
  "schema": "gse.nfl_2026_all_games.v1",
- "generated_at_utc": "2026-12-28T01:08:13Z",
+ "generated_at_utc": "2026-12-28T04:59:35Z",
  "season": 2026,
  "source": "nflverse games.parquet (CC-BY 4.0)",
  "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
@@ -17,8 +17,8 @@
  ],
  "checks": {
   "games_total": 272,
-  "games_final": 238,
-  "games_scheduled": 34,
+  "games_final": 239,
+  "games_scheduled": 33,
   "weeks": [
    1,
    2,
@@ -48,7 +48,7 @@
   "duplicate_matchups": 0,
   "market_column_leaks": 0,
   "last_final_gameday": "2026-12-27",
-  "first_scheduled_gameday": "2026-12-27"
+  "first_scheduled_gameday": "2026-12-28"
  },
  "calendar_counts": {
   "preseason": 49,
@@ -60,26 +60,26 @@
   "nfl_2026_all_games": {
    "path": "data/2026/games/nfl_2026_all_games.csv",
    "rows": 272,
-   "bytes": 65010,
-   "sha256": "6e2825a86949741a4eeb4e486c7cd0f00ee38ea1b347189dff9fa72acc703f15"
+   "bytes": 65040,
+   "sha256": "08d525ad4a93dbed7d1db048ec7698ea342737c46385670d06e82fa27b0f238e"
   },
   "nfl_2026_calendar_all_games": {
    "path": "data/2026/games/nfl_2026_calendar_all_games.csv",
    "rows": 334,
    "bytes": 45423,
-   "sha256": "d8455baebffcee831fc55a4487a5a37b38da18c1d8018e9dd5b852ed22d6a19a"
+   "sha256": "5c24b92406b0f952a8446c520c761629f0a0451bbfe0010a2e1bdc527b6f5fe1"
   },
   "nfl_2026_standings": {
    "path": "data/2026/games/nfl_2026_standings.csv",
    "rows": 32,
-   "bytes": 1600,
-   "sha256": "9f0f06c22c5f6beef6ff9faa8a4e4f86c66ff18dab7ad7184119c3696dae4cc2"
+   "bytes": 1602,
+   "sha256": "cb3ed4327f6da7a420d939d98b507700df10d61835dd65b48ee64df416228e1f"
   },
   "nfl_2026_week_summary": {
    "path": "data/2026/games/nfl_2026_week_summary.csv",
    "rows": 18,
    "bytes": 703,
-   "sha256": "c5a11506f60fc743297d25d0b1fdbaa8834b374f007432dde21d73cae0e5b1d9"
+   "sha256": "7706d6bf92c964eb8d162a843f9955d77166e3383d7618d2df009bf8c2be34f8"
   }
  }
 }

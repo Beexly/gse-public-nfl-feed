@@ -3,8 +3,8 @@ San Francisco 49ers,SF,15,13,2,0,436,299,137,0.8667
 Buffalo Bills,BUF,15,13,2,0,448,329,119,0.8667
 Chicago Bears,CHI,15,12,3,0,406,317,89,0.8
 Detroit Lions,DET,14,11,3,0,401,319,82,0.7857
+Jacksonville Jaguars,JAX,15,11,4,0,406,257,149,0.7333
 Denver Broncos,DEN,15,11,4,0,357,323,34,0.7333
-Jacksonville Jaguars,JAX,14,10,4,0,376,233,143,0.7143
 Seattle Seahawks,SEA,15,10,5,0,359,245,114,0.6667
 Kansas City Chiefs,KC,15,10,5,0,358,248,110,0.6667
 Cincinnati Bengals,CIN,15,10,5,0,418,339,79,0.6667
@@ -22,7 +22,7 @@ Tampa Bay Buccaneers,TB,15,6,9,0,342,332,10,0.4
 New York Jets,NYJ,15,6,9,0,335,328,7,0.4
 Las Vegas Raiders,LV,15,6,9,0,355,422,-67,0.4
 Baltimore Ravens,BAL,15,5,9,1,333,386,-53,0.3667
-Dallas Cowboys,DAL,14,5,9,0,408,417,-9,0.3571
+Dallas Cowboys,DAL,15,5,10,0,432,447,-15,0.3333
 New Orleans Saints,NO,15,5,10,0,352,397,-45,0.3333
 Indianapolis Colts,IND,15,4,11,0,305,392,-87,0.2667
 Atlanta Falcons,ATL,15,4,11,0,271,380,-109,0.2667

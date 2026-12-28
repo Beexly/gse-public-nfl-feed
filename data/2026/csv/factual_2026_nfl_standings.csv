@@ -7,7 +7,7 @@ AFC,AFC North,Cincinnati Bengals,10,5,0,418,339,79
 AFC,AFC North,Pittsburgh Steelers,8,6,1,282,272,10
 AFC,AFC North,Cleveland Browns,8,7,0,288,303,-15
 AFC,AFC North,Baltimore Ravens,5,9,1,333,386,-53
-AFC,AFC South,Jacksonville Jaguars,10,4,0,376,233,143
+AFC,AFC South,Jacksonville Jaguars,11,4,0,406,257,149
 AFC,AFC South,Houston Texans,6,9,0,341,309,32
 AFC,AFC South,Indianapolis Colts,4,11,0,305,392,-87
 AFC,AFC South,Tennessee Titans,3,12,0,298,408,-110
@@ -17,7 +17,7 @@ AFC,AFC West,Las Vegas Raiders,6,9,0,355,422,-67
 AFC,AFC West,Los Angeles Chargers,3,12,0,274,390,-116
 NFC,NFC East,New York Giants,8,5,1,314,328,-14
 NFC,NFC East,Washington Commanders,7,7,1,325,338,-13
-NFC,NFC East,Dallas Cowboys,5,9,0,408,417,-9
+NFC,NFC East,Dallas Cowboys,5,10,0,432,447,-15
 NFC,NFC East,Philadelphia Eagles,4,11,0,274,383,-109
 NFC,NFC North,Chicago Bears,12,3,0,406,317,89
 NFC,NFC North,Detroit Lions,11,3,0,401,319,82
