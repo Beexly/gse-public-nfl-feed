@@ -298,7 +298,7 @@ game_id,season,season_type,week,gameday,kickoff_utc,away_team,away_abbr,away_sco
 2026_16_NE_NYJ,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,New England Patriots,NE,0,New York Jets,NYJ,34,FINAL,MetLife Stadium
 2026_16_TB_ATL,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,TB,26,Atlanta Falcons,ATL,9,FINAL,Mercedes-Benz Stadium
 2026_16_TEN_LV,2026,regular,16,2026-12-27,2026-12-27T21:05:00Z,Tennessee Titans,TEN,10,Las Vegas Raiders,LV,16,FINAL,Allegiant Stadium
-2026_16_SF_KC,2026,regular,16,2026-12-27,2026-12-27T21:25:00Z,San Francisco 49ers,SF,,Kansas City Chiefs,KC,,SCHEDULED,GEHA Field at Arrowhead Stadium
+2026_16_SF_KC,2026,regular,16,2026-12-27,2026-12-27T21:25:00Z,San Francisco 49ers,SF,9,Kansas City Chiefs,KC,20,FINAL,GEHA Field at Arrowhead Stadium
 2026_16_JAX_DAL,2026,regular,16,2026-12-27,2026-12-28T01:20:00Z,Jacksonville Jaguars,JAX,,Dallas Cowboys,DAL,,SCHEDULED,AT&T Stadium
 2026_16_NYG_DET,2026,regular,16,2026-12-28,2026-12-29T01:15:00Z,New York Giants,NYG,,Detroit Lions,DET,,SCHEDULED,Ford Field
 2026_17_BAL_CIN,2026,regular,17,2026-12-31,2027-01-01T01:15:00Z,Baltimore Ravens,BAL,,Cincinnati Bengals,CIN,,SCHEDULED,Paycor Stadium
