@@ -36,45 +36,54 @@ CANONICAL_PATH = REPO_ROOT / "dataset" / "gse_2026_nfl_postgame_master_dataset.j
 STANDINGS_CSV_PATH = CSV_DIR / "factual_2026_nfl_standings.csv"
 ET = ZoneInfo("America/New_York")
 
-TEAM_META: dict[str, tuple[str, str, str]] = {
-    "BUF": ("AFC", "AFC East", "Buffalo Bills"),
-    "MIA": ("AFC", "AFC East", "Miami Dolphins"),
-    "NE": ("AFC", "AFC East", "New England Patriots"),
-    "NYJ": ("AFC", "AFC East", "New York Jets"),
-    "BAL": ("AFC", "AFC North", "Baltimore Ravens"),
-    "CIN": ("AFC", "AFC North", "Cincinnati Bengals"),
-    "CLE": ("AFC", "AFC North", "Cleveland Browns"),
-    "PIT": ("AFC", "AFC North", "Pittsburgh Steelers"),
-    "HOU": ("AFC", "AFC South", "Houston Texans"),
-    "IND": ("AFC", "AFC South", "Indianapolis Colts"),
-    "JAX": ("AFC", "AFC South", "Jacksonville Jaguars"),
-    "TEN": ("AFC", "AFC South", "Tennessee Titans"),
-    "DEN": ("AFC", "AFC West", "Denver Broncos"),
-    "KC": ("AFC", "AFC West", "Kansas City Chiefs"),
-    "LAC": ("AFC", "AFC West", "Los Angeles Chargers"),
-    "LV": ("AFC", "AFC West", "Las Vegas Raiders"),
-    "DAL": ("NFC", "NFC East", "Dallas Cowboys"),
-    "NYG": ("NFC", "NFC East", "New York Giants"),
-    "PHI": ("NFC", "NFC East", "Philadelphia Eagles"),
-    "WAS": ("NFC", "NFC East", "Washington Commanders"),
-    "CHI": ("NFC", "NFC North", "Chicago Bears"),
-    "DET": ("NFC", "NFC North", "Detroit Lions"),
-    "GB": ("NFC", "NFC North", "Green Bay Packers"),
-    "MIN": ("NFC", "NFC North", "Minnesota Vikings"),
-    "ATL": ("NFC", "NFC South", "Atlanta Falcons"),
-    "CAR": ("NFC", "NFC South", "Carolina Panthers"),
-    "NO": ("NFC", "NFC South", "New Orleans Saints"),
-    "TB": ("NFC", "NFC South", "Tampa Bay Buccaneers"),
-    "ARI": ("NFC", "NFC West", "Arizona Cardinals"),
-    "LA": ("NFC", "NFC West", "Los Angeles Rams"),
-    "SEA": ("NFC", "NFC West", "Seattle Seahawks"),
-    "SF": ("NFC", "NFC West", "San Francisco 49ers"),
-}
+AFC_EAST = "AFC East"
+AFC_NORTH = "AFC North"
+AFC_SOUTH = "AFC South"
+AFC_WEST = "AFC West"
+NFC_EAST = "NFC East"
+NFC_NORTH = "NFC North"
+NFC_SOUTH = "NFC South"
+NFC_WEST = "NFC West"
 
 DIVISION_ORDER = [
-    "AFC East", "AFC North", "AFC South", "AFC West",
-    "NFC East", "NFC North", "NFC South", "NFC West",
+    AFC_EAST, AFC_NORTH, AFC_SOUTH, AFC_WEST,
+    NFC_EAST, NFC_NORTH, NFC_SOUTH, NFC_WEST,
 ]
+
+TEAM_META: dict[str, tuple[str, str, str]] = {
+    "BUF": ("AFC", AFC_EAST, "Buffalo Bills"),
+    "MIA": ("AFC", AFC_EAST, "Miami Dolphins"),
+    "NE": ("AFC", AFC_EAST, "New England Patriots"),
+    "NYJ": ("AFC", AFC_EAST, "New York Jets"),
+    "BAL": ("AFC", AFC_NORTH, "Baltimore Ravens"),
+    "CIN": ("AFC", AFC_NORTH, "Cincinnati Bengals"),
+    "CLE": ("AFC", AFC_NORTH, "Cleveland Browns"),
+    "PIT": ("AFC", AFC_NORTH, "Pittsburgh Steelers"),
+    "HOU": ("AFC", AFC_SOUTH, "Houston Texans"),
+    "IND": ("AFC", AFC_SOUTH, "Indianapolis Colts"),
+    "JAX": ("AFC", AFC_SOUTH, "Jacksonville Jaguars"),
+    "TEN": ("AFC", AFC_SOUTH, "Tennessee Titans"),
+    "DEN": ("AFC", AFC_WEST, "Denver Broncos"),
+    "KC": ("AFC", AFC_WEST, "Kansas City Chiefs"),
+    "LAC": ("AFC", AFC_WEST, "Los Angeles Chargers"),
+    "LV": ("AFC", AFC_WEST, "Las Vegas Raiders"),
+    "DAL": ("NFC", NFC_EAST, "Dallas Cowboys"),
+    "NYG": ("NFC", NFC_EAST, "New York Giants"),
+    "PHI": ("NFC", NFC_EAST, "Philadelphia Eagles"),
+    "WAS": ("NFC", NFC_EAST, "Washington Commanders"),
+    "CHI": ("NFC", NFC_NORTH, "Chicago Bears"),
+    "DET": ("NFC", NFC_NORTH, "Detroit Lions"),
+    "GB": ("NFC", NFC_NORTH, "Green Bay Packers"),
+    "MIN": ("NFC", NFC_NORTH, "Minnesota Vikings"),
+    "ATL": ("NFC", NFC_SOUTH, "Atlanta Falcons"),
+    "CAR": ("NFC", NFC_SOUTH, "Carolina Panthers"),
+    "NO": ("NFC", NFC_SOUTH, "New Orleans Saints"),
+    "TB": ("NFC", NFC_SOUTH, "Tampa Bay Buccaneers"),
+    "ARI": ("NFC", NFC_WEST, "Arizona Cardinals"),
+    "LA": ("NFC", NFC_WEST, "Los Angeles Rams"),
+    "SEA": ("NFC", NFC_WEST, "Seattle Seahawks"),
+    "SF": ("NFC", NFC_WEST, "San Francisco 49ers"),
+}
 
 DAY_ABBR = {
     "Monday": "Mon",
