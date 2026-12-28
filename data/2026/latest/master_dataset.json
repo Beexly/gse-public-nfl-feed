@@ -1,6 +1,6 @@
 {
-  "schema_version": "2026.12.27-wk16_snf-v1",
-  "generated_at_utc": "2026-12-28T04:59:35Z",
+  "schema_version": "2026.12.28-wk16_snf-v1",
+  "generated_at_utc": "2026-12-28T14:26:09Z",
   "entity": "Galaxy Sports Network LLC (DBA Galaxy Sports Edge)",
   "domain": "https://galaxysportsedge.com",
   "nfl_season": 2026,
@@ -19,7 +19,7 @@
   "tables": {
     "factual_2026_nfl_standings": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2026-12-28T04:59:35Z",
+      "as_of": "2026-12-28T14:26:09Z",
       "columns": [
         "conference",
         "division",
@@ -566,7 +566,7 @@
     },
     "factual_2026_active_week_scores": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2026-12-28T04:59:35Z",
+      "as_of": "2026-12-28T14:26:09Z",
       "columns": [
         "week",
         "day",
@@ -1527,11 +1527,11 @@
     ],
     "window_tag": "WK16_SNF",
     "games_sha256": {
-      "nfl_2026_all_games": "08d525ad4a93dbed7d1db048ec7698ea342737c46385670d06e82fa27b0f238e",
+      "nfl_2026_all_games": "a5db58525db7260a246371682242ddde13d7a9ee7b6a71036b2f22f3ab8811dd",
       "nfl_2026_calendar_all_games": "5c24b92406b0f952a8446c520c761629f0a0451bbfe0010a2e1bdc527b6f5fe1",
       "nfl_2026_standings": "cb3ed4327f6da7a420d939d98b507700df10d61835dd65b48ee64df416228e1f",
       "nfl_2026_week_summary": "7706d6bf92c964eb8d162a843f9955d77166e3383d7618d2df009bf8c2be34f8"
     },
-    "as_of": "2026-12-28T04:59:35Z"
+    "as_of": "2026-12-28T14:26:09Z"
   }
 }
