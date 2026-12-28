@@ -285,37 +285,37 @@ game_id,season,season_type,week,gameday,kickoff_utc,away_team,away_abbr,away_sco
 2026_15_DEN_LV,2026,regular,15,2026-12-20,2026-12-20T21:25:00Z,Denver Broncos,DEN,31,Las Vegas Raiders,LV,30,FINAL,Allegiant Stadium
 2026_15_DET_MIN,2026,regular,15,2026-12-20,2026-12-21T01:20:00Z,Detroit Lions,DET,27,Minnesota Vikings,MIN,24,FINAL,U.S. Bank Stadium
 2026_15_NE_KC,2026,regular,15,2026-12-21,2026-12-22T01:15:00Z,New England Patriots,NE,23,Kansas City Chiefs,KC,20,FINAL,GEHA Field at Arrowhead Stadium
-2026_16_HOU_PHI,2026,regular,16,2026-12-24,2026-12-25T01:15:00Z,Houston Texans,HOU,,Philadelphia Eagles,PHI,,SCHEDULED,Lincoln Financial Field
-2026_16_GB_CHI,2026,regular,16,2026-12-25,2026-12-25T18:00:00Z,Green Bay Packers,GB,,Chicago Bears,CHI,,SCHEDULED,Soldier Field
-2026_16_BUF_DEN,2026,regular,16,2026-12-25,2026-12-25T21:30:00Z,Buffalo Bills,BUF,,Denver Broncos,DEN,,SCHEDULED,Empower Field at Mile High
-2026_16_LA_SEA,2026,regular,16,2026-12-25,2026-12-26T01:15:00Z,Los Angeles Rams,LA,,Seattle Seahawks,SEA,,SCHEDULED,Lumen Field
-2026_16_CIN_IND,2026,regular,16,2026-12-26,2026-12-26T21:30:00Z,Cincinnati Bengals,CIN,,Indianapolis Colts,IND,,SCHEDULED,Lucas Oil Stadium
-2026_16_WAS_MIN,2026,regular,16,2026-12-26,2026-12-27T01:00:00Z,Washington Commanders,WAS,,Minnesota Vikings,MIN,,SCHEDULED,U.S. Bank Stadium
-2026_16_ARI_NO,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Arizona Cardinals,ARI,,New Orleans Saints,NO,,SCHEDULED,New Orleans Superdome
-2026_16_CAR_PIT,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Carolina Panthers,CAR,,Pittsburgh Steelers,PIT,,SCHEDULED,Acrisure Stadium
-2026_16_CLE_BAL,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Cleveland Browns,CLE,,Baltimore Ravens,BAL,,SCHEDULED,M&T Bank Stadium
-2026_16_LAC_MIA,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Los Angeles Chargers,LAC,,Miami Dolphins,MIA,,SCHEDULED,Hard Rock Stadium
-2026_16_NE_NYJ,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,New England Patriots,NE,,New York Jets,NYJ,,SCHEDULED,MetLife Stadium
-2026_16_TB_ATL,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,TB,,Atlanta Falcons,ATL,,SCHEDULED,Mercedes-Benz Stadium
+2026_16_HOU_PHI,2026,regular,16,2026-12-24,2026-12-25T01:15:00Z,Houston Texans,HOU,17,Philadelphia Eagles,PHI,13,FINAL,Lincoln Financial Field
+2026_16_GB_CHI,2026,regular,16,2026-12-25,2026-12-25T18:00:00Z,Green Bay Packers,GB,19,Chicago Bears,CHI,21,FINAL,Soldier Field
+2026_16_BUF_DEN,2026,regular,16,2026-12-25,2026-12-25T21:30:00Z,Buffalo Bills,BUF,24,Denver Broncos,DEN,20,FINAL,Empower Field at Mile High
+2026_16_LA_SEA,2026,regular,16,2026-12-25,2026-12-26T01:15:00Z,Los Angeles Rams,LA,13,Seattle Seahawks,SEA,20,FINAL,Lumen Field
+2026_16_CIN_IND,2026,regular,16,2026-12-26,2026-12-26T21:30:00Z,Cincinnati Bengals,CIN,41,Indianapolis Colts,IND,23,FINAL,Lucas Oil Stadium
+2026_16_WAS_MIN,2026,regular,16,2026-12-26,2026-12-27T01:00:00Z,Washington Commanders,WAS,17,Minnesota Vikings,MIN,10,FINAL,U.S. Bank Stadium
+2026_16_ARI_NO,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Arizona Cardinals,ARI,16,New Orleans Saints,NO,41,FINAL,New Orleans Superdome
+2026_16_CAR_PIT,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Carolina Panthers,CAR,16,Pittsburgh Steelers,PIT,6,FINAL,Acrisure Stadium
+2026_16_CLE_BAL,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Cleveland Browns,CLE,20,Baltimore Ravens,BAL,23,FINAL,M&T Bank Stadium
+2026_16_LAC_MIA,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Los Angeles Chargers,LAC,22,Miami Dolphins,MIA,20,FINAL,Hard Rock Stadium
+2026_16_NE_NYJ,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,New England Patriots,NE,0,New York Jets,NYJ,34,FINAL,MetLife Stadium
+2026_16_TB_ATL,2026,regular,16,2026-12-27,2026-12-27T18:00:00Z,Tampa Bay Buccaneers,TB,26,Atlanta Falcons,ATL,9,FINAL,Mercedes-Benz Stadium
 2026_16_TEN_LV,2026,regular,16,2026-12-27,2026-12-27T21:05:00Z,Tennessee Titans,TEN,,Las Vegas Raiders,LV,,SCHEDULED,Allegiant Stadium
 2026_16_SF_KC,2026,regular,16,2026-12-27,2026-12-27T21:25:00Z,San Francisco 49ers,SF,,Kansas City Chiefs,KC,,SCHEDULED,GEHA Field at Arrowhead Stadium
 2026_16_JAX_DAL,2026,regular,16,2026-12-27,2026-12-28T01:20:00Z,Jacksonville Jaguars,JAX,,Dallas Cowboys,DAL,,SCHEDULED,AT&T Stadium
 2026_16_NYG_DET,2026,regular,16,2026-12-28,2026-12-29T01:15:00Z,New York Giants,NYG,,Detroit Lions,DET,,SCHEDULED,Ford Field
 2026_17_BAL_CIN,2026,regular,17,2026-12-31,2027-01-01T01:15:00Z,Baltimore Ravens,BAL,,Cincinnati Bengals,CIN,,SCHEDULED,Paycor Stadium
+2026_17_WAS_JAX,2026,regular,17,2027-01-02,2027-01-02T21:30:00Z,Washington Commanders,WAS,,Jacksonville Jaguars,JAX,,SCHEDULED,EverBank Stadium
+2026_17_KC_LAC,2026,regular,17,2027-01-02,2027-01-03T01:00:00Z,Kansas City Chiefs,KC,,Los Angeles Chargers,LAC,,SCHEDULED,SoFi Stadium
 2026_17_BUF_MIA,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Buffalo Bills,BUF,,Miami Dolphins,MIA,,SCHEDULED,Hard Rock Stadium
-2026_17_DEN_NE,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Denver Broncos,DEN,,New England Patriots,NE,,SCHEDULED,Gillette Stadium
 2026_17_IND_CLE,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Indianapolis Colts,IND,,Cleveland Browns,CLE,,SCHEDULED,Huntington Bank Field
-2026_17_KC_LAC,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Kansas City Chiefs,KC,,Los Angeles Chargers,LAC,,SCHEDULED,SoFi Stadium
 2026_17_LA_TB,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Los Angeles Rams,LA,,Tampa Bay Buccaneers,TB,,SCHEDULED,Raymond James Stadium
 2026_17_MIN_NYJ,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Minnesota Vikings,MIN,,New York Jets,NYJ,,SCHEDULED,MetLife Stadium
 2026_17_NO_ATL,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,New Orleans Saints,NO,,Atlanta Falcons,ATL,,SCHEDULED,Mercedes-Benz Stadium
 2026_17_NYG_DAL,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,New York Giants,NYG,,Dallas Cowboys,DAL,,SCHEDULED,AT&T Stadium
 2026_17_PIT_TEN,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Pittsburgh Steelers,PIT,,Tennessee Titans,TEN,,SCHEDULED,Nissan Stadium
 2026_17_SEA_CAR,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Seattle Seahawks,SEA,,Carolina Panthers,CAR,,SCHEDULED,Bank of America Stadium
-2026_17_WAS_JAX,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Washington Commanders,WAS,,Jacksonville Jaguars,JAX,,SCHEDULED,EverBank Stadium
 2026_17_LV_ARI,2026,regular,17,2027-01-03,2027-01-03T21:05:00Z,Las Vegas Raiders,LV,,Arizona Cardinals,ARI,,SCHEDULED,State Farm Stadium
 2026_17_DET_CHI,2026,regular,17,2027-01-03,2027-01-03T21:25:00Z,Detroit Lions,DET,,Chicago Bears,CHI,,SCHEDULED,Soldier Field
-2026_17_PHI_SF,2026,regular,17,2027-01-03,2027-01-04T01:20:00Z,Philadelphia Eagles,PHI,,San Francisco 49ers,SF,,SCHEDULED,Levi's Stadium
+2026_17_PHI_SF,2026,regular,17,2027-01-03,2027-01-03T21:25:00Z,Philadelphia Eagles,PHI,,San Francisco 49ers,SF,,SCHEDULED,Levi's Stadium
+2026_17_DEN_NE,2026,regular,17,2027-01-03,2027-01-04T01:20:00Z,Denver Broncos,DEN,,New England Patriots,NE,,SCHEDULED,Gillette Stadium
 2026_17_HOU_GB,2026,regular,17,2027-01-04,2027-01-05T01:15:00Z,Houston Texans,HOU,,Green Bay Packers,GB,,SCHEDULED,Lambeau Field
 2026_18_ATL_CAR,2026,regular,18,2027-01-10,2027-01-10T18:00:00Z,Atlanta Falcons,ATL,,Carolina Panthers,CAR,,SCHEDULED,Bank of America Stadium
 2026_18_CHI_MIN,2026,regular,18,2027-01-10,2027-01-10T18:00:00Z,Chicago Bears,CHI,,Minnesota Vikings,MIN,,SCHEDULED,U.S. Bank Stadium

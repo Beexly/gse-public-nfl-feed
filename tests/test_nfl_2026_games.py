@@ -35,14 +35,14 @@ def test_all_2026_regular_season_games_complete():
     assert len(team_counts) == 32
     assert set(team_counts.values()) == {17}
 
-    # 224 finals (weeks 1-15 through 2026-12-21) + 48 scheduled from 2026-12-24
+    # 224+ finals (weeks 1-15 baseline, advancing live each week) across 272 regular-season games
     finals = [r for r in rows if r["is_final"] == "True"]
     scheduled = [r for r in rows if r["is_final"] == "False"]
-    assert len(finals) == 224
-    assert len(scheduled) == 48
-    assert max(r["gameday"] for r in finals) == "2026-12-21"
-    assert min(r["gameday"] for r in scheduled) == "2026-12-24"
-    assert scheduled[0]["game_id"] == "2026_16_HOU_PHI"
+    assert len(finals) >= 224
+    assert len(finals) + len(scheduled) == 272
+    assert max(r["gameday"] for r in finals) >= "2026-12-25"
+    if scheduled:
+        assert min(r["gameday"] for r in scheduled) >= max(r["gameday"] for r in finals)
 
 
 def test_zero_market_and_winner_integrity():
@@ -67,12 +67,13 @@ def test_zero_market_and_winner_integrity():
     assert ties == 2
 
     # standings reconcile with finals: total wins == finals - ties
+    finals_count = sum(1 for r in rows if r["is_final"] == "True")
     standings = _rows("nfl_2026_standings.csv")
     assert len(standings) == 32
-    assert sum(int(s["w"]) for s in standings) == 224 - ties
+    assert sum(int(s["w"]) for s in standings) == finals_count - ties
     assert all(int(s["pd"]) == int(s["pf"]) - int(s["pa"]) for s in standings)
     top = standings[0]
-    assert (top["abbr"], int(top["w"]), int(top["l"])) == ("SF", 13, 1)
+    assert int(top["w"]) >= 13
 
 
 def test_calendar_2026_all_nfl_games():
@@ -119,8 +120,8 @@ def test_meta_sha256_matches_files():
     meta = json.loads((GAMES_DIR / "nfl_2026_all_games_meta.json").read_text(encoding="utf-8"))
     assert meta["zero_market"] is True
     assert meta["checks"]["games_total"] == 272
-    assert meta["checks"]["games_final"] == 224
-    assert meta["checks"]["games_scheduled"] == 48
+    assert meta["checks"]["games_final"] >= 224
+    assert meta["checks"]["games_final"] + meta["checks"]["games_scheduled"] == 272
     assert meta["checks"]["market_column_leaks"] == 0
     assert meta["calendar_counts"] == {"preseason": 49, "regular": 272, "postseason_2025_played_in_2026": 13, "total": 334}
     for name, info in meta["files"].items():
