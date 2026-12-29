@@ -1,12 +1,12 @@
 {
-  "schema_version": "2026.12.28-wk16_snf-v1",
-  "generated_at_utc": "2026-12-28T14:26:09Z",
+  "schema_version": "2026.12.28-wk16_final-v1",
+  "generated_at_utc": "2026-12-29T04:59:30Z",
   "entity": "Galaxy Sports Network LLC (DBA Galaxy Sports Edge)",
   "domain": "https://galaxysportsedge.com",
   "nfl_season": 2026,
   "active_nfl_week": 16,
-  "window_tag": "WK16_SNF",
-  "upcoming_slate_note": "Week 16 in progress (15/16 finals recorded; 1 remaining from 2026-12-28).",
+  "window_tag": "WK16_FINAL",
+  "upcoming_slate_note": "Week 16 complete (16/16 finals recorded).",
   "governance_invariants": {
     "zero_bookmaker_anchoring": true,
     "conviction_format": "integer XX/100 only (no % confidence badges)",
@@ -19,7 +19,7 @@
   "tables": {
     "factual_2026_nfl_standings": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2026-12-28T14:26:09Z",
+      "as_of": "2026-12-29T04:59:30Z",
       "columns": [
         "conference",
         "division",
@@ -213,11 +213,11 @@
           "NFC East",
           "New York Giants",
           "8",
-          "5",
+          "6",
           "1",
-          "314",
-          "328",
-          "-14"
+          "324",
+          "345",
+          "-21"
         ],
         [
           "NFC",
@@ -267,12 +267,12 @@
           "NFC",
           "NFC North",
           "Detroit Lions",
-          "11",
+          "12",
           "3",
           "0",
-          "401",
-          "319",
-          "82"
+          "418",
+          "329",
+          "89"
         ],
         [
           "NFC",
@@ -566,7 +566,7 @@
     },
     "factual_2026_active_week_scores": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2026-12-28T14:26:09Z",
+      "as_of": "2026-12-29T04:59:30Z",
       "columns": [
         "week",
         "day",
@@ -749,11 +749,11 @@
           "Mon",
           "2026-12-28",
           "8:15PM",
-          "SCHEDULED",
+          "FINAL",
           "New York Giants",
-          "",
+          "10",
           "Detroit Lions",
-          ""
+          "17"
         ]
       ]
     }
@@ -957,12 +957,12 @@
         "conference": "NFC",
         "division": "NFC East",
         "wins": 8,
-        "losses": 5,
+        "losses": 6,
         "ties": 1,
-        "win_pct": 0.607,
-        "pf": 314,
-        "pa": 328,
-        "pd": -14
+        "win_pct": 0.567,
+        "pf": 324,
+        "pa": 345,
+        "pd": -21
       },
       {
         "team": "Washington Commanders",
@@ -1016,13 +1016,13 @@
         "team": "Detroit Lions",
         "conference": "NFC",
         "division": "NFC North",
-        "wins": 11,
+        "wins": 12,
         "losses": 3,
         "ties": 0,
-        "win_pct": 0.786,
-        "pf": 401,
-        "pa": 319,
-        "pd": 82
+        "win_pct": 0.8,
+        "pf": 418,
+        "pa": 329,
+        "pd": 89
       },
       {
         "team": "Minnesota Vikings",
@@ -1518,20 +1518,20 @@
         "day": "Mon",
         "date": "2026-12-28",
         "time_et": "8:15PM",
-        "status": "SCHEDULED",
+        "status": "FINAL",
         "visitor": "New York Giants",
-        "visitor_pts": null,
+        "visitor_pts": 10,
         "home": "Detroit Lions",
-        "home_pts": null
+        "home_pts": 17
       }
     ],
-    "window_tag": "WK16_SNF",
+    "window_tag": "WK16_FINAL",
     "games_sha256": {
-      "nfl_2026_all_games": "a5db58525db7260a246371682242ddde13d7a9ee7b6a71036b2f22f3ab8811dd",
-      "nfl_2026_calendar_all_games": "5c24b92406b0f952a8446c520c761629f0a0451bbfe0010a2e1bdc527b6f5fe1",
-      "nfl_2026_standings": "cb3ed4327f6da7a420d939d98b507700df10d61835dd65b48ee64df416228e1f",
-      "nfl_2026_week_summary": "7706d6bf92c964eb8d162a843f9955d77166e3383d7618d2df009bf8c2be34f8"
+      "nfl_2026_all_games": "2d2e92ccb04434ff31a7ea84907177fbcf333ddaddf4c57436214c5028acf0db",
+      "nfl_2026_calendar_all_games": "667dd505ed7be596669b562da1b0ca80aa70de9dd0e5fa460b8558ce6220071b",
+      "nfl_2026_standings": "c668f395373fd5345974ce9588bf2bba6c5a78407ee16f9cc871fc9e25f12799",
+      "nfl_2026_week_summary": "7cdba6f0538af84530cbe111fa9c1bc8e0f77b25c6f444f64f4541630978ac9d"
     },
-    "as_of": "2026-12-28T14:26:09Z"
+    "as_of": "2026-12-29T04:59:30Z"
   }
 }

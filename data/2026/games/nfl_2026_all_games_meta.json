@@ -1,6 +1,6 @@
 {
  "schema": "gse.nfl_2026_all_games.v1",
- "generated_at_utc": "2026-12-28T14:26:09Z",
+ "generated_at_utc": "2026-12-29T04:59:30Z",
  "season": 2026,
  "source": "nflverse games.parquet (CC-BY 4.0)",
  "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
@@ -17,8 +17,8 @@
  ],
  "checks": {
   "games_total": 272,
-  "games_final": 239,
-  "games_scheduled": 33,
+  "games_final": 240,
+  "games_scheduled": 32,
   "weeks": [
    1,
    2,
@@ -47,8 +47,8 @@
   "all_teams_17_games": true,
   "duplicate_matchups": 0,
   "market_column_leaks": 0,
-  "last_final_gameday": "2026-12-27",
-  "first_scheduled_gameday": "2026-12-28"
+  "last_final_gameday": "2026-12-28",
+  "first_scheduled_gameday": "2026-12-31"
  },
  "calendar_counts": {
   "preseason": 49,
@@ -60,26 +60,26 @@
   "nfl_2026_all_games": {
    "path": "data/2026/games/nfl_2026_all_games.csv",
    "rows": 272,
-   "bytes": 65030,
-   "sha256": "a5db58525db7260a246371682242ddde13d7a9ee7b6a71036b2f22f3ab8811dd"
+   "bytes": 65061,
+   "sha256": "2d2e92ccb04434ff31a7ea84907177fbcf333ddaddf4c57436214c5028acf0db"
   },
   "nfl_2026_calendar_all_games": {
    "path": "data/2026/games/nfl_2026_calendar_all_games.csv",
    "rows": 334,
    "bytes": 45423,
-   "sha256": "5c24b92406b0f952a8446c520c761629f0a0451bbfe0010a2e1bdc527b6f5fe1"
+   "sha256": "667dd505ed7be596669b562da1b0ca80aa70de9dd0e5fa460b8558ce6220071b"
   },
   "nfl_2026_standings": {
    "path": "data/2026/games/nfl_2026_standings.csv",
    "rows": 32,
-   "bytes": 1602,
-   "sha256": "cb3ed4327f6da7a420d939d98b507700df10d61835dd65b48ee64df416228e1f"
+   "bytes": 1599,
+   "sha256": "c668f395373fd5345974ce9588bf2bba6c5a78407ee16f9cc871fc9e25f12799"
   },
   "nfl_2026_week_summary": {
    "path": "data/2026/games/nfl_2026_week_summary.csv",
    "rows": 18,
    "bytes": 703,
-   "sha256": "7706d6bf92c964eb8d162a843f9955d77166e3383d7618d2df009bf8c2be34f8"
+   "sha256": "7cdba6f0538af84530cbe111fa9c1bc8e0f77b25c6f444f64f4541630978ac9d"
   }
  }
 }
