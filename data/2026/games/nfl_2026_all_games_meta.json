@@ -1,6 +1,6 @@
 {
  "schema": "gse.nfl_2026_all_games.v1",
- "generated_at_utc": "2027-01-01T04:59:05Z",
+ "generated_at_utc": "2027-01-01T14:24:47Z",
  "season": 2026,
  "source": "nflverse games.parquet (CC-BY 4.0)",
  "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
@@ -60,8 +60,8 @@
   "nfl_2026_all_games": {
    "path": "data/2026/games/nfl_2026_all_games.csv",
    "rows": 272,
-   "bytes": 65083,
-   "sha256": "7fa5c24c53c8a26c2e0b63ea022fe422d48e83cd49891a6addcc04f7be1b946e"
+   "bytes": 65074,
+   "sha256": "f71cfd9af8fd68f8fa2dae47c0ff0711516f313f61b633c2c9f36fd139e4b095"
   },
   "nfl_2026_calendar_all_games": {
    "path": "data/2026/games/nfl_2026_calendar_all_games.csv",
