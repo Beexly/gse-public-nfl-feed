@@ -301,7 +301,7 @@ game_id,season,season_type,week,gameday,kickoff_utc,away_team,away_abbr,away_sco
 2026_16_SF_KC,2026,regular,16,2026-12-27,2026-12-27T21:25:00Z,San Francisco 49ers,SF,9,Kansas City Chiefs,KC,20,FINAL,GEHA Field at Arrowhead Stadium
 2026_16_JAX_DAL,2026,regular,16,2026-12-27,2026-12-28T01:20:00Z,Jacksonville Jaguars,JAX,30,Dallas Cowboys,DAL,24,FINAL,AT&T Stadium
 2026_16_NYG_DET,2026,regular,16,2026-12-28,2026-12-29T01:15:00Z,New York Giants,NYG,10,Detroit Lions,DET,17,FINAL,Ford Field
-2026_17_BAL_CIN,2026,regular,17,2026-12-31,2027-01-01T01:15:00Z,Baltimore Ravens,BAL,,Cincinnati Bengals,CIN,,SCHEDULED,Paycor Stadium
+2026_17_BAL_CIN,2026,regular,17,2026-12-31,2027-01-01T01:15:00Z,Baltimore Ravens,BAL,30,Cincinnati Bengals,CIN,37,FINAL,Paycor Stadium
 2026_17_WAS_JAX,2026,regular,17,2027-01-02,2027-01-02T21:30:00Z,Washington Commanders,WAS,,Jacksonville Jaguars,JAX,,SCHEDULED,EverBank Stadium
 2026_17_KC_LAC,2026,regular,17,2027-01-02,2027-01-03T01:00:00Z,Kansas City Chiefs,KC,,Los Angeles Chargers,LAC,,SCHEDULED,SoFi Stadium
 2026_17_BUF_MIA,2026,regular,17,2027-01-03,2027-01-03T18:00:00Z,Buffalo Bills,BUF,,Miami Dolphins,MIA,,SCHEDULED,Hard Rock Stadium

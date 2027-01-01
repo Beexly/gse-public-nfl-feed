@@ -1,6 +1,6 @@
 {
  "schema": "gse.nfl_2026_all_games.v1",
- "generated_at_utc": "2026-12-31T14:24:48Z",
+ "generated_at_utc": "2027-01-01T04:59:05Z",
  "season": 2026,
  "source": "nflverse games.parquet (CC-BY 4.0)",
  "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
@@ -17,8 +17,8 @@
  ],
  "checks": {
   "games_total": 272,
-  "games_final": 240,
-  "games_scheduled": 32,
+  "games_final": 241,
+  "games_scheduled": 31,
   "weeks": [
    1,
    2,
@@ -47,8 +47,8 @@
   "all_teams_17_games": true,
   "duplicate_matchups": 0,
   "market_column_leaks": 0,
-  "last_final_gameday": "2026-12-28",
-  "first_scheduled_gameday": "2026-12-31"
+  "last_final_gameday": "2026-12-31",
+  "first_scheduled_gameday": "2027-01-02"
  },
  "calendar_counts": {
   "preseason": 49,
@@ -60,26 +60,26 @@
   "nfl_2026_all_games": {
    "path": "data/2026/games/nfl_2026_all_games.csv",
    "rows": 272,
-   "bytes": 65052,
-   "sha256": "9d4f8c93e2c6d8dadc696fcbc50246381ff3a3d41d3f6992467a091863376d1c"
+   "bytes": 65083,
+   "sha256": "7fa5c24c53c8a26c2e0b63ea022fe422d48e83cd49891a6addcc04f7be1b946e"
   },
   "nfl_2026_calendar_all_games": {
    "path": "data/2026/games/nfl_2026_calendar_all_games.csv",
    "rows": 334,
    "bytes": 45423,
-   "sha256": "667dd505ed7be596669b562da1b0ca80aa70de9dd0e5fa460b8558ce6220071b"
+   "sha256": "d8bb5a16fec9e4848f7a5c62d4776010ba5caad2551f980bf1f29eb14181c52a"
   },
   "nfl_2026_standings": {
    "path": "data/2026/games/nfl_2026_standings.csv",
    "rows": 32,
-   "bytes": 1599,
-   "sha256": "c668f395373fd5345974ce9588bf2bba6c5a78407ee16f9cc871fc9e25f12799"
+   "bytes": 1600,
+   "sha256": "c4e626056dff929ccd80eafc10570031b514247f97a9d68d061dc5606d456589"
   },
   "nfl_2026_week_summary": {
    "path": "data/2026/games/nfl_2026_week_summary.csv",
    "rows": 18,
-   "bytes": 703,
-   "sha256": "7cdba6f0538af84530cbe111fa9c1bc8e0f77b25c6f444f64f4541630978ac9d"
+   "bytes": 704,
+   "sha256": "1390d8f713f7c1ced5997e1e6d85015805208aae58db4781843d36bfc31e0bfa"
   }
  }
 }

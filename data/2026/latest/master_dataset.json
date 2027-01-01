@@ -1,12 +1,12 @@
 {
-  "schema_version": "2026.12.31-wk16_final-v1",
-  "generated_at_utc": "2026-12-31T14:24:48Z",
+  "schema_version": "2026.12.31-wk17_tnf-v1",
+  "generated_at_utc": "2027-01-01T04:59:05Z",
   "entity": "Galaxy Sports Network LLC (DBA Galaxy Sports Edge)",
   "domain": "https://galaxysportsedge.com",
   "nfl_season": 2026,
-  "active_nfl_week": 16,
-  "window_tag": "WK16_FINAL",
-  "upcoming_slate_note": "Week 16 complete (16/16 finals recorded).",
+  "active_nfl_week": 17,
+  "window_tag": "WK17_TNF",
+  "upcoming_slate_note": "Week 17 in progress (1/16 finals recorded; 15 remaining from 2027-01-02).",
   "governance_invariants": {
     "zero_bookmaker_anchoring": true,
     "conviction_format": "integer XX/100 only (no % confidence badges)",
@@ -19,7 +19,7 @@
   "tables": {
     "factual_2026_nfl_standings": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2026-12-31T14:24:48Z",
+      "as_of": "2027-01-01T04:59:05Z",
       "columns": [
         "conference",
         "division",
@@ -80,12 +80,12 @@
           "AFC",
           "AFC North",
           "Cincinnati Bengals",
-          "10",
+          "11",
           "5",
           "0",
-          "418",
-          "339",
-          "79"
+          "455",
+          "369",
+          "86"
         ],
         [
           "AFC",
@@ -114,11 +114,11 @@
           "AFC North",
           "Baltimore Ravens",
           "5",
-          "9",
+          "10",
           "1",
-          "333",
-          "386",
-          "-53"
+          "363",
+          "423",
+          "-60"
         ],
         [
           "AFC",
@@ -566,7 +566,7 @@
     },
     "factual_2026_active_week_scores": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2026-12-31T14:24:48Z",
+      "as_of": "2027-01-01T04:59:05Z",
       "columns": [
         "week",
         "day",
@@ -580,180 +580,180 @@
       ],
       "rows": [
         [
-          "16",
+          "17",
           "Thu",
-          "2026-12-24",
+          "2026-12-31",
           "8:15PM",
           "FINAL",
-          "Houston Texans",
-          "17",
-          "Philadelphia Eagles",
-          "13"
-        ],
-        [
-          "16",
-          "Fri",
-          "2026-12-25",
-          "1:00PM",
-          "FINAL",
-          "Green Bay Packers",
-          "19",
-          "Chicago Bears",
-          "21"
-        ],
-        [
-          "16",
-          "Fri",
-          "2026-12-25",
-          "4:30PM",
-          "FINAL",
-          "Buffalo Bills",
-          "24",
-          "Denver Broncos",
-          "20"
-        ],
-        [
-          "16",
-          "Fri",
-          "2026-12-25",
-          "8:15PM",
-          "FINAL",
-          "Los Angeles Rams",
-          "13",
-          "Seattle Seahawks",
-          "20"
-        ],
-        [
-          "16",
-          "Sat",
-          "2026-12-26",
-          "4:30PM",
-          "FINAL",
-          "Cincinnati Bengals",
-          "41",
-          "Indianapolis Colts",
-          "23"
-        ],
-        [
-          "16",
-          "Sat",
-          "2026-12-26",
-          "8:00PM",
-          "FINAL",
-          "Washington Commanders",
-          "17",
-          "Minnesota Vikings",
-          "10"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "1:00PM",
-          "FINAL",
-          "Arizona Cardinals",
-          "16",
-          "New Orleans Saints",
-          "41"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "1:00PM",
-          "FINAL",
-          "Carolina Panthers",
-          "16",
-          "Pittsburgh Steelers",
-          "6"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "1:00PM",
-          "FINAL",
-          "Cleveland Browns",
-          "20",
           "Baltimore Ravens",
-          "23"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "1:00PM",
-          "FINAL",
-          "Los Angeles Chargers",
-          "22",
-          "Miami Dolphins",
-          "20"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "1:00PM",
-          "FINAL",
-          "New England Patriots",
-          "0",
-          "New York Jets",
-          "34"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "1:00PM",
-          "FINAL",
-          "Tampa Bay Buccaneers",
-          "26",
-          "Atlanta Falcons",
-          "9"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "4:05PM",
-          "FINAL",
-          "Tennessee Titans",
-          "10",
-          "Las Vegas Raiders",
-          "16"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "4:25PM",
-          "FINAL",
-          "San Francisco 49ers",
-          "9",
-          "Kansas City Chiefs",
-          "20"
-        ],
-        [
-          "16",
-          "Sun",
-          "2026-12-27",
-          "8:20PM",
-          "FINAL",
-          "Jacksonville Jaguars",
           "30",
-          "Dallas Cowboys",
-          "24"
+          "Cincinnati Bengals",
+          "37"
         ],
         [
-          "16",
-          "Mon",
-          "2026-12-28",
-          "8:15PM",
-          "FINAL",
+          "17",
+          "Sat",
+          "2027-01-02",
+          "4:30PM",
+          "SCHEDULED",
+          "Washington Commanders",
+          "",
+          "Jacksonville Jaguars",
+          ""
+        ],
+        [
+          "17",
+          "Sat",
+          "2027-01-02",
+          "8:00PM",
+          "SCHEDULED",
+          "Kansas City Chiefs",
+          "",
+          "Los Angeles Chargers",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "1:00PM",
+          "SCHEDULED",
+          "Buffalo Bills",
+          "",
+          "Miami Dolphins",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "1:00PM",
+          "SCHEDULED",
+          "Indianapolis Colts",
+          "",
+          "Cleveland Browns",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "1:00PM",
+          "SCHEDULED",
+          "Los Angeles Rams",
+          "",
+          "Tampa Bay Buccaneers",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "1:00PM",
+          "SCHEDULED",
+          "Minnesota Vikings",
+          "",
+          "New York Jets",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "1:00PM",
+          "SCHEDULED",
+          "New Orleans Saints",
+          "",
+          "Atlanta Falcons",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "1:00PM",
+          "SCHEDULED",
           "New York Giants",
-          "10",
+          "",
+          "Dallas Cowboys",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "1:00PM",
+          "SCHEDULED",
+          "Pittsburgh Steelers",
+          "",
+          "Tennessee Titans",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "1:00PM",
+          "SCHEDULED",
+          "Seattle Seahawks",
+          "",
+          "Carolina Panthers",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "4:05PM",
+          "SCHEDULED",
+          "Las Vegas Raiders",
+          "",
+          "Arizona Cardinals",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "4:25PM",
+          "SCHEDULED",
           "Detroit Lions",
-          "17"
+          "",
+          "Chicago Bears",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "4:25PM",
+          "SCHEDULED",
+          "Philadelphia Eagles",
+          "",
+          "San Francisco 49ers",
+          ""
+        ],
+        [
+          "17",
+          "Sun",
+          "2027-01-03",
+          "8:20PM",
+          "SCHEDULED",
+          "Denver Broncos",
+          "",
+          "New England Patriots",
+          ""
+        ],
+        [
+          "17",
+          "Mon",
+          "2027-01-04",
+          "8:15PM",
+          "SCHEDULED",
+          "Houston Texans",
+          "",
+          "Green Bay Packers",
+          ""
         ]
       ]
     }
@@ -812,13 +812,13 @@
         "team": "Cincinnati Bengals",
         "conference": "AFC",
         "division": "AFC North",
-        "wins": 10,
+        "wins": 11,
         "losses": 5,
         "ties": 0,
-        "win_pct": 0.667,
-        "pf": 418,
-        "pa": 339,
-        "pd": 79
+        "win_pct": 0.688,
+        "pf": 455,
+        "pa": 369,
+        "pd": 86
       },
       {
         "team": "Pittsburgh Steelers",
@@ -849,12 +849,12 @@
         "conference": "AFC",
         "division": "AFC North",
         "wins": 5,
-        "losses": 9,
+        "losses": 10,
         "ties": 1,
-        "win_pct": 0.367,
-        "pf": 333,
-        "pa": 386,
-        "pd": -53
+        "win_pct": 0.344,
+        "pf": 363,
+        "pa": 423,
+        "pd": -60
       },
       {
         "team": "Jacksonville Jaguars",
@@ -1349,189 +1349,189 @@
     ],
     "active_week_scores": [
       {
-        "week": 16,
+        "week": 17,
         "day": "Thu",
-        "date": "2026-12-24",
+        "date": "2026-12-31",
         "time_et": "8:15PM",
         "status": "FINAL",
-        "visitor": "Houston Texans",
-        "visitor_pts": 17,
-        "home": "Philadelphia Eagles",
-        "home_pts": 13
-      },
-      {
-        "week": 16,
-        "day": "Fri",
-        "date": "2026-12-25",
-        "time_et": "1:00PM",
-        "status": "FINAL",
-        "visitor": "Green Bay Packers",
-        "visitor_pts": 19,
-        "home": "Chicago Bears",
-        "home_pts": 21
-      },
-      {
-        "week": 16,
-        "day": "Fri",
-        "date": "2026-12-25",
-        "time_et": "4:30PM",
-        "status": "FINAL",
-        "visitor": "Buffalo Bills",
-        "visitor_pts": 24,
-        "home": "Denver Broncos",
-        "home_pts": 20
-      },
-      {
-        "week": 16,
-        "day": "Fri",
-        "date": "2026-12-25",
-        "time_et": "8:15PM",
-        "status": "FINAL",
-        "visitor": "Los Angeles Rams",
-        "visitor_pts": 13,
-        "home": "Seattle Seahawks",
-        "home_pts": 20
-      },
-      {
-        "week": 16,
-        "day": "Sat",
-        "date": "2026-12-26",
-        "time_et": "4:30PM",
-        "status": "FINAL",
-        "visitor": "Cincinnati Bengals",
-        "visitor_pts": 41,
-        "home": "Indianapolis Colts",
-        "home_pts": 23
-      },
-      {
-        "week": 16,
-        "day": "Sat",
-        "date": "2026-12-26",
-        "time_et": "8:00PM",
-        "status": "FINAL",
-        "visitor": "Washington Commanders",
-        "visitor_pts": 17,
-        "home": "Minnesota Vikings",
-        "home_pts": 10
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "1:00PM",
-        "status": "FINAL",
-        "visitor": "Arizona Cardinals",
-        "visitor_pts": 16,
-        "home": "New Orleans Saints",
-        "home_pts": 41
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "1:00PM",
-        "status": "FINAL",
-        "visitor": "Carolina Panthers",
-        "visitor_pts": 16,
-        "home": "Pittsburgh Steelers",
-        "home_pts": 6
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "1:00PM",
-        "status": "FINAL",
-        "visitor": "Cleveland Browns",
-        "visitor_pts": 20,
-        "home": "Baltimore Ravens",
-        "home_pts": 23
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "1:00PM",
-        "status": "FINAL",
-        "visitor": "Los Angeles Chargers",
-        "visitor_pts": 22,
-        "home": "Miami Dolphins",
-        "home_pts": 20
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "1:00PM",
-        "status": "FINAL",
-        "visitor": "New England Patriots",
-        "visitor_pts": 0,
-        "home": "New York Jets",
-        "home_pts": 34
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "1:00PM",
-        "status": "FINAL",
-        "visitor": "Tampa Bay Buccaneers",
-        "visitor_pts": 26,
-        "home": "Atlanta Falcons",
-        "home_pts": 9
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "4:05PM",
-        "status": "FINAL",
-        "visitor": "Tennessee Titans",
-        "visitor_pts": 10,
-        "home": "Las Vegas Raiders",
-        "home_pts": 16
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "4:25PM",
-        "status": "FINAL",
-        "visitor": "San Francisco 49ers",
-        "visitor_pts": 9,
-        "home": "Kansas City Chiefs",
-        "home_pts": 20
-      },
-      {
-        "week": 16,
-        "day": "Sun",
-        "date": "2026-12-27",
-        "time_et": "8:20PM",
-        "status": "FINAL",
-        "visitor": "Jacksonville Jaguars",
+        "visitor": "Baltimore Ravens",
         "visitor_pts": 30,
-        "home": "Dallas Cowboys",
-        "home_pts": 24
+        "home": "Cincinnati Bengals",
+        "home_pts": 37
       },
       {
-        "week": 16,
-        "day": "Mon",
-        "date": "2026-12-28",
-        "time_et": "8:15PM",
-        "status": "FINAL",
+        "week": 17,
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time_et": "4:30PM",
+        "status": "SCHEDULED",
+        "visitor": "Washington Commanders",
+        "visitor_pts": null,
+        "home": "Jacksonville Jaguars",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sat",
+        "date": "2027-01-02",
+        "time_et": "8:00PM",
+        "status": "SCHEDULED",
+        "visitor": "Kansas City Chiefs",
+        "visitor_pts": null,
+        "home": "Los Angeles Chargers",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "1:00PM",
+        "status": "SCHEDULED",
+        "visitor": "Buffalo Bills",
+        "visitor_pts": null,
+        "home": "Miami Dolphins",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "1:00PM",
+        "status": "SCHEDULED",
+        "visitor": "Indianapolis Colts",
+        "visitor_pts": null,
+        "home": "Cleveland Browns",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "1:00PM",
+        "status": "SCHEDULED",
+        "visitor": "Los Angeles Rams",
+        "visitor_pts": null,
+        "home": "Tampa Bay Buccaneers",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "1:00PM",
+        "status": "SCHEDULED",
+        "visitor": "Minnesota Vikings",
+        "visitor_pts": null,
+        "home": "New York Jets",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "1:00PM",
+        "status": "SCHEDULED",
+        "visitor": "New Orleans Saints",
+        "visitor_pts": null,
+        "home": "Atlanta Falcons",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "1:00PM",
+        "status": "SCHEDULED",
         "visitor": "New York Giants",
-        "visitor_pts": 10,
-        "home": "Detroit Lions",
-        "home_pts": 17
+        "visitor_pts": null,
+        "home": "Dallas Cowboys",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "1:00PM",
+        "status": "SCHEDULED",
+        "visitor": "Pittsburgh Steelers",
+        "visitor_pts": null,
+        "home": "Tennessee Titans",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "1:00PM",
+        "status": "SCHEDULED",
+        "visitor": "Seattle Seahawks",
+        "visitor_pts": null,
+        "home": "Carolina Panthers",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "4:05PM",
+        "status": "SCHEDULED",
+        "visitor": "Las Vegas Raiders",
+        "visitor_pts": null,
+        "home": "Arizona Cardinals",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "4:25PM",
+        "status": "SCHEDULED",
+        "visitor": "Detroit Lions",
+        "visitor_pts": null,
+        "home": "Chicago Bears",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "4:25PM",
+        "status": "SCHEDULED",
+        "visitor": "Philadelphia Eagles",
+        "visitor_pts": null,
+        "home": "San Francisco 49ers",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Sun",
+        "date": "2027-01-03",
+        "time_et": "8:20PM",
+        "status": "SCHEDULED",
+        "visitor": "Denver Broncos",
+        "visitor_pts": null,
+        "home": "New England Patriots",
+        "home_pts": null
+      },
+      {
+        "week": 17,
+        "day": "Mon",
+        "date": "2027-01-04",
+        "time_et": "8:15PM",
+        "status": "SCHEDULED",
+        "visitor": "Houston Texans",
+        "visitor_pts": null,
+        "home": "Green Bay Packers",
+        "home_pts": null
       }
     ],
-    "window_tag": "WK16_FINAL",
+    "window_tag": "WK17_TNF",
     "games_sha256": {
-      "nfl_2026_all_games": "9d4f8c93e2c6d8dadc696fcbc50246381ff3a3d41d3f6992467a091863376d1c",
-      "nfl_2026_calendar_all_games": "667dd505ed7be596669b562da1b0ca80aa70de9dd0e5fa460b8558ce6220071b",
-      "nfl_2026_standings": "c668f395373fd5345974ce9588bf2bba6c5a78407ee16f9cc871fc9e25f12799",
-      "nfl_2026_week_summary": "7cdba6f0538af84530cbe111fa9c1bc8e0f77b25c6f444f64f4541630978ac9d"
+      "nfl_2026_all_games": "7fa5c24c53c8a26c2e0b63ea022fe422d48e83cd49891a6addcc04f7be1b946e",
+      "nfl_2026_calendar_all_games": "d8bb5a16fec9e4848f7a5c62d4776010ba5caad2551f980bf1f29eb14181c52a",
+      "nfl_2026_standings": "c4e626056dff929ccd80eafc10570031b514247f97a9d68d061dc5606d456589",
+      "nfl_2026_week_summary": "1390d8f713f7c1ced5997e1e6d85015805208aae58db4781843d36bfc31e0bfa"
     },
-    "as_of": "2026-12-31T14:24:48Z"
+    "as_of": "2027-01-01T04:59:05Z"
   }
 }
