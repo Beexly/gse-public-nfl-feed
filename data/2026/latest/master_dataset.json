@@ -1,6 +1,6 @@
 {
-  "schema_version": "2027.01.01-wk17_tnf-v1",
-  "generated_at_utc": "2027-01-01T14:24:47Z",
+  "schema_version": "2027.01.02-wk17_tnf-v1",
+  "generated_at_utc": "2027-01-02T14:24:16Z",
   "entity": "Galaxy Sports Network LLC (DBA Galaxy Sports Edge)",
   "domain": "https://galaxysportsedge.com",
   "nfl_season": 2026,
@@ -19,7 +19,7 @@
   "tables": {
     "factual_2026_nfl_standings": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2027-01-01T14:24:47Z",
+      "as_of": "2027-01-02T14:24:16Z",
       "columns": [
         "conference",
         "division",
@@ -566,7 +566,7 @@
     },
     "factual_2026_active_week_scores": {
       "source_url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.parquet",
-      "as_of": "2027-01-01T14:24:47Z",
+      "as_of": "2027-01-02T14:24:16Z",
       "columns": [
         "week",
         "day",
@@ -1532,6 +1532,6 @@
       "nfl_2026_standings": "c4e626056dff929ccd80eafc10570031b514247f97a9d68d061dc5606d456589",
       "nfl_2026_week_summary": "1390d8f713f7c1ced5997e1e6d85015805208aae58db4781843d36bfc31e0bfa"
     },
-    "as_of": "2027-01-01T14:24:47Z"
+    "as_of": "2027-01-02T14:24:16Z"
   }
 }
